@@ -1,0 +1,13 @@
+Customer_ID,Age,City,Annual_Income,Gender,Membership,Purchased
+1,25,Delhi,40000,Female,Silver,No
+2,32,Mumbai,,Male,Gold,Yes
+3,47,Lucknow,85000,Female,Gold,Yes
+4,,Delhi,52000,Male,Bronze,No
+5,29,Mumbai,46000,Female,Silver,No
+6,51,Lucknow,,Male,Gold,Yes
+7,38,Delhi,61000,,Silver,Yes
+8,23,Mumbai,31000,Female,Bronze,No
+9,44,Lucknow,72000,Male,Gold,Yes
+10,35,,58000,Female,Silver,No
+11,27,Delhi,39000,Male,Bronze,No
+12,41,Mumbai,69000,Female,Gold,Yes
