@@ -5,7 +5,7 @@
 ## Contents
 | File | Description | Status |
 |---|---|---|
-| `Data_Pre_Processing_Part_1_Anushka_Shankar_2026_522.ipynb` | Missing values, encoding, train/test split, feature scaling | 🚧 In progress |
+| `Data_Pre_Processing_Part_1_Anushka_Shankar_2026_522.ipynb` | Missing values, encoding, train/test split, feature scaling | ✅ Complete |
 | `customers.csv` | Small sample customer dataset used in the notebook | — |
 
 ## Tools
