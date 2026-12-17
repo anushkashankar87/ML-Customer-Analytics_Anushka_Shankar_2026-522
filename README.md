@@ -1,4 +1,4 @@
-# Supervised Learning – Practice Notebooks
+# ML Customer Analytics – Supervised Learning Notebooks
 
 **Anushka Shankar** · Roll No. 2026/522
 
