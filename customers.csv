@@ -1,309 +1,1021 @@
-Customer_ID,Age,Gender,City,Annual_Income,Membership,Signup_Date,Monthly_Visits,Avg_Order_Value,Purchased
-1,25,Female,Delhi,40000,Silver,2022-05-09,6,2117.02,No
-2,32,Male,Mumbai,,Gold,31/08/2021,11,1444.00,Yes
-3,47,Female,Lucknow,85000,Gold,2022-04-24,5,738.22,Yes
-4,,Male,Delhi,52000,Bronze,2019-03-02,5,2407.39,No
-5,29,Female,Mumbai,46000,Silver,2024-11-09,5,1371.70,No
-6,51,Male,Lucknow,,Gold,16/02/2021,2,1111.14,Yes
-7,38,,Delhi,61000,Silver,2024-05-04,2,2238.84,Yes
-8,23,Female,Mumbai,31000,Bronze,2021-04-19,7,585.17,No
-9,44,Male,Lucknow,72000,Gold,2024-11-16,6,1677.00,Yes
-10,35,Female,,58000,Silver,2022-04-12,7,3016.52,No
-11,27,Male,Delhi,39000,Bronze,2025-01-21,1,1391.48,No
-12,41,Female,Mumbai,69000,Gold,2023-07-30,8,1263.78,Yes
-13,39,F,Mumbai,67000,Silver ,21-May-2023,8,1750.69,Yes
-14,32,Male,lucknow,18000,Bronze,01/03/2021,5,501.19,No
-15,18,Male,Delhi,36000,Bronze,2020-02-20,3,2091.52,Yes
-16,45,Female,Delhi,77000,Platinum ,2020-12-04,10,2279.28,Yes
-17,18,Male,Delhi,37000,Bronze,20-Feb-2025,4,,Yes
-18,52,Female,Bengaluru,58000,Bronze,11/04/2022,4,1549.67,No
-19,31,Female,Pune,29000,silver,2023-02-03,6,1056.52,N
-20,35,Female,Delhi,58000,Bronze,27/07/2019,3,1241.63,No
-21,7,Female,Delhi,68000,Gold,2020-03-03,4,1003.33,Yes
-22,34,Female,Mumbai,43000,Bronze ,02-Aug-2021,2,686.94,No
-23,35,Male,Lucknow,70000,Silver,26-Sep-2024,5,3365.96,yes
-24,22,Male,Bengaluru,,BRONZE,13-Dec-2024,5,432.17,No
-25,,M,Lucknow,58000,Silver,24/05/2020,,1052.94,No
-26,,Male,Mumbai,63000,Gold,28/12/2021,7,,Yes
-27,47,Female,Mumbai,30000,Bronze,27/12/2019,1,715.74,No
-28,36,Male,Pune,31000,Bronze,17/05/2020,6,979.07,No
-29,-2,M,Mumbai,50000,Bronze,2023-10-22,1,378.44,NO
-30,41,Male,Pune,46000,Bronze,2021-03-25,2,1276.07,No
-31,45,female,Delhi,55000,Bronze,2019-05-24,3,1345.19,No
-32,53,Male,Lucknow,38000,Bronze,2020-09-06,4,542.59,No
-33,18,Male,Mumbai,28000,bronze,2022-04-22,3,764.54,Yes
-34,34,Male,Delhi,47000,Silver,2023-01-17,6,1572.38,No
-35,25,Male,LUCKNOW,27000,Bronze,2020-10-08,8,251.19,yes
-36,31,Female,Delhi,Rs 51000,Silver,20/10/2023,2,642.95,No
-37,57,Male,Pune,Rs 75000,Gold,2020-05-13,5,2964.21,Yes
-38,,Female,Bengaluru,84000,Platinum ,06/04/2024,3,2480.58,Yes
-39,26,Female,Delhi,24000,Bronze,2020-03-20,4,1153.36,Yes
-40,35,Female,Bengaluru,61000,Gold,2019-08-30,5,1913.79,Yes
-41,38,Male,MUMBAI,70000,Gold,2024-11-23,6,1779.05,YES
-42,45,Female,Delhi,44000,Bronze,09/01/2019,1,810.57,No
-43,33,Male,pune,56000,Silver,23/10/2019,4,756.32,Yes
-44,43,MALE,Pune,42000,Bronze,2025-05-15,,1240.82,No
-45,40,Female,Mumbai,75000,Gold,28-May-2025,8,3101.27,yes
-46,18,F,Pune,Rs 18000,Bronze,2023-02-11,2,1183.65,No
-47,,Male,,400000,Bronze,2024-06-27,3,1287.93,No
-48,45,Male,Delhi,Rs 68000,Bronze,20/09/2023,4,2614.42,Yes
-49,48,Male,Pune,51000,Bronze,2020-09-06,4,,Yes
-50,43,Female,Delhi,94000,platinum,2024-12-29,8,2103.21,Yes
-51,36,Female,Delhi,18000,Bronze,2023-11-03,4,426.24,N
-52,24,Male,DELHI,21000,Bronze,2021-11-02,4,845.99,No
-24,22,Male,Bengaluru,,BRONZE,13-Dec-2024,5,432.17,No
-53,,female,Bengaluru,59000,Silver,05/02/2019,8,2394.64,Yes
-54,47,Female,Bengaluru,73000,Platinum,20-Jul-2020,7,1023.08,Yes
-55,21,Female,Lucknow,18000,Bronze,2020-07-12,4,1208.97,No
-56,27,,,52000,BRONZE,2022-06-24,2,1173.94,No
-57,45,Female,,42000,Bronze,13/04/2025,1,897.79,No
-58,44,Male,Delhi,79000,Silver,2023-04-03,2,2212.07,No
-59,33,Female,Delhi,44000,Bronze,2019-12-02,1,1137.99,No
-60,55,Female,Delhi,"Rs. 72,000",Gold,2019-02-21,4,1730.23,Yes
-61,32,,Mumbai,55000,Bronze,2019-01-15,1,744.03,No
-62,30,F,Mumbai,"Rs. 58,000",Silver,2020-05-16,4,2039.03,no
-63,24,Male,Bengaluru,22000,Bronze,2019-10-31,1,833.86,No
-64,18,?,Pune,Rs 18000,Bronze,2023-09-23,3,1182.96,No
-65,19,Female,Bengaluru,59000,Platinum,2022-08-13,8,,Y
-66,28,Female,Lucknow,48000,Silver,,9,1951.55,Yes
-67,21,male,Pune,29000,Bronze,2022-03-19,3,769.91,No
-68,46,Female,delhi,59000,Bronze,2023-11-15,3,616.81,Yes
-69,23,Male,Pune,28000,Bronze,26-Sep-2024,4,1396.39,No
-70,34,Male,Delhi,29000,Bronze,18/07/2022,3,825.68,No
-71,42, Female,Lucknow,56000,Silver,06-May-2024,6,1887.63,N
-72,26,M,MUMBAI,44000,silver,2020-09-25,4,606.25,Yes
-73,34,,Lucknow,22000,Bronze,28-Sep-2023,2,564.98,No
-74,18,Female,Lucknow,18000,Bronze,2022-10-31,3,405.94,No
-75,32,Male,Mumbai,42000,Silver,2024-07-27,7,1574.41,Yes
-76,40,Female,Pune,,Platinum,2022-09-13,6,606.33,Yes
-77,40,Female,Mumbai,"50,000",Silver,15-Jul-2024,2,375.95,No
-78,42,M,Delhi,47000,Bronze,30/03/2022,4,988.53,No
-79,27,Female,Pune,37000,Silver,2022-09-12,6,964.34,No
-80,29,Female,Pune,42000,Silver,2022-04-14,4,1333.59,Yes
-81,48,Male,pune,34000,Bronze,2022-02-05,2,1321.37,No
-82,45,M,Pune,58000,Silver,2020-12-30,5,1366.13,Yes
-83,41,Female,Mumbai,64000,Gold,12/06/2022,4,1520.69,yes
-84,22,Male,Mumbai,39000,Bronze,25/04/2025,2,559.52,No
-85,48,Male,Bengaluru,68000,Platinum,2022-04-04,14,1448.85,Yes
-86,42,Female,Mumbai,22000,BRONZE,2022-01-25,5,792.05,No
-87,37,Female,Delhi,46000,Silver,2019-10-29,9,3012.68,Yes
-88,37,male,Delhi,36000,Bronze,20-Sep-2020,4,2171.56,No
-89,48,Female,Bengaluru,71000,Platinum,2021-07-12,10,1609.01,Yes
-90,20,Male,Pune,35000,Bronze,2025-03-06,1,1068.57,No
-91,38,Male, Bengaluru ,23000,Bronze,2023-08-03,3,816.44,No
-92,30,Female,Delhi,18000,Bronze,2021-08-23,3,583.67,No
-93,54,Male,New Delhi,35000,Gold,13/08/2020,8,1606.34,Yes
-94,32,Male,Delhi,23000,Bronze,2023-02-15,4,1133.16,No
-95,58,M,Mumbai,76000,Gold,2020-08-17,9,534.76,Yes
-96,37,Male,Bengaluru,53000,Silver,2019-10-31,6,673.03,Yes
-97,24,female,Bengaluru,,Bronze,2019-06-30,2,1521.17,No
-162,29,Male,Delhi,47000,Silver,2019-07-31,1,1426.83,No
-98,47,Male,Mumbai,52000,SILVER,2021-09-23,5,866.46,Yes
-99,53,Male,Pune,54000,Silver,2021-03-04,5,947.69,Yes
-100,49,Female,Pune,,Gold,2020-06-26,4,2844.00,Yes
-101,48,FEMALE,Lucknow,59000,Gold,2020-12-01,6,1700.81,Yes
-102,,Male,Pune,41000,Bronze,2020-06-01,1,672.01,No
-103,31,Male,Mumbai,69000,Platinum,05/10/2021,7,3033.35,Yes
-104,56,Male,Pune,65000,Platinum,2021-05-29,5,879.85,Yes
-105,20,Female,Bengaluru,37000,BRONZE,27/01/2024,3,900.43,No
-106,47,Female,Bengaluru,80000,Gold,15-Mar-2020,5,1743.86,Yes
-107,39,Female,Bengaluru,,Silver,24/06/2023,2,535.22,No
-108,36,Female,Mumbai,59000,Silver,18/09/2024,5,2322.87,Yes
-109,53,Female,Lucknow,83000,Platinum,20-Dec-2023,5,3909.89,Yes
-110,46,Male,Pune,74000,Gold,2020-01-08,9,1188.98,Yes
-111,49,Male,delhi,67000,Platinum,2020-09-12,6,1229.44,Yes
-112,30,Male,Lucknow,47000,Silver,2019-12-22,5,1961.22,Yes
-113,47,Male,Pune,47000,Bronze,10/01/2021,2,2518.94,No
-114,40,Male,Mumbai,"50,000",Silver,2023-02-27,2,,No
-115,26,Female,Lucknow,"30,000",Bronze,2020-05-04,4,1568.06,No
-116,47,Female,Bengaluru,"54,000",Silver,2021-04-11,6,1183.35,N
-117,33,Male,Delhi,33000,Bronze,19/01/2019,4,744.85,Yes
-118,35, Female,Bengaluru,47000,Silver ,2019-09-26,4,1633.18,Yes
-119,31,Male,Lucknow,18000,Bronze,12-Nov-2022,1,1212.86,No
-120,30,Female,Bengaluru,48000,Silver,2023-10-28,5,1280.19,No
-121,51, Male,MUMBAI,Rs 73000,Platinum,2019-06-18,8,1780.13,Yes
-138,45,F,Mumbai,80000,Platinum,08-Jun-2025,3,2092.95,Yes
-122,30,Female,Mumbai,,Gold,20-Dec-2024,7,1389.24,Yes
-123,35,Male,Pune,44000,Bronze,14/12/2022,5,773.75,No
-124,48,Male,pune,49000,Bronze,17/09/2022,2,1641.07,No
-125,24,Female,Pune,18000,Bronze,2020-07-16,1,2263.79,No
-126,26,FEMALE,Mumbai,"37,000",Bronze,2023-07-23,2,2321.24,No
-127,43,Male,Lucknow,21000,Bronze,2024-01-30,6,601.31,NO
-128,33,Female,Mumbai,Rs 45000,Bronze,29/03/2024,6,2232.34,Yes
-207,30,Female,Mumbai,50000,Gold,2025-01-21,8,2007.49,Yes
-129,34,Male,Mumbai,37000,Bronze,04/05/2020,2,741.63,No
-130,47,,Delhi,"50,000",Silver,2025-04-28,5,1354.58,Yes
-131,29,Male,Mumbai,42000,Bronze,2022-07-07,6,2527.75,Yes
-132,60,Female,DELHI,"Rs. 68,000",Gold,28/09/2022,7,1400.78,Yes
-133,36,Male,Mumbai,Rs 45000,Silver,09-Dec-2022,3,859.79,No
-134,48,Female,Lucknow,34000,Bronze,2019-03-15,2,563.56,No
-135,42,M,Lucknow,18000,Bronze,,4,,No
-136,37,MALE,bengaluru,47000,Gold,2021-07-03,6,1101.47,Yes
-137,26,Male,Pune,42000,Bronze,2024-09-10,4,1448.10,No
-138,45,F,Mumbai,80000,Platinum,08-Jun-2025,3,2092.95,Yes
-139,45,M,Mumbai,26000,Bronze,,8,1154.42,No
-140,32,Male,Delhi,35000,Bronze,,3,426.95,No
-141,40,Female,Lucknow,26000,Bronze,2025-05-27,0,1347.81,No
-142,38,Male,Lucknow,28000,Bronze,2021-04-18,2,1054.74,No
-143,22,Male, Mumbai ,31000,Bronze,19/01/2021,3,1029.00,No
-144,31,Female,Bengaluru,47000,Silver,2019-04-21,8,757.67,Yes
-145,36,Female,LUCKNOW,30000,Bronze ,06-Mar-2021,2,1469.20,no
-211,34,Male,Delhi,51000,Bronze,01/06/2019,4,1142.58,No
-146,45,Female,,66000,Gold,2021-03-30,4,2016.77,Yes
-147,18,Female,DELHI,54000,Gold,2022-02-24,3,1592.25,Yes
-148,39,Male,Pune,56000,Gold,2023-02-27,7,929.44,Yes
-149,19,male,Bengaluru,38000,Bronze,2025-04-23,5,1271.04,Yes
-150,25,Female,Delhi,62000,bronze,2025-02-05,5,1164.87,Yes
-151,26,Female,MUMBAI,42000,Bronze,2020-11-08,4,1654.54,No
-152,50,Male,,71000,Gold,07-Nov-2023,,1585.45,Yes
-153,48,Male,Delhi,47000,Platinum,2022-04-16,3,631.42,No
-154,,Female,Delhi,47000,Silver ,2023-07-17,,936.96,Yes
-155,30,Female, Pune ,20000,Bronze,18-Sep-2024,1,935.36,No
-156,35,Female,Delhi,66000,Platinum,2021-12-11,6,535.82,Yes 
-157,46,Female,Delhi,43000,Silver,01/03/2019,7,1417.32,Yes
-158,51,Female,Delhi,77000,Platinum,2025-02-17,10,1711.14,Yes
-159,38,Female,Mumbai,57000,Gold,2024-12-27,14,2117.82,Yes
-160,48,Male,Pune,,Bronze,2023-01-13,1,1833.52,No
-161,27,Female,Mumbai,46000,Silver,30/08/2020,4,1031.45,Yes
-162,29,Male,Delhi,47000,Silver,2019-07-31,1,1426.83,No
-163,27,Female,Pune,32000,Bronze ,2023-08-17,2,724.72,NO
-164,29,Male,Delhi,24000,Bronze,2024-12-01,3,,No
-165,53,Female,Mumbai,65000,Bronze,20-Mar-2021,3,2740.15,No
-166,0,Female,Delhi,58000,Bronze,2022-06-19,3,841.77,No
-167,40,Female, Bengaluru ,45000,Silver,2021-01-30,5,1570.22,No
-168,39,Male, Delhi ,37000,Silver,03-Feb-2023,4,1295.53,Yes
-169,26,Male,LUCKNOW,30000,Gold,2021-12-25,2,1668.84,No
-80,29,Female,Pune,42000,Silver,2022-04-14,4,1333.59,Yes
-170,50,Male,Delhi,58000,Gold,2021-08-09,4,2354.54,Yes
-171,60,Female,Mumbai,,silver,2022-02-16,4,2545.60,No
-172,18,Female,Bengaluru,25000,Silver,2024-09-01,3,1723.82,No
-173,37,Female,Lucknow,57000,Bronze,2019-09-03,4,,Yes
-174,27,Female,Delhi,65000,Silver,2020-07-11,3,2429.47,Yes
-175,33,Female,Pune,30000,Silver,18-Sep-2022,6,991.60,No
-176,52,Male,Mumbai,59000,Gold,2024-06-24,5,1046.58,Yes
-177,18,Female,Mumbai,39000,Bronze,2023-05-01,1,848.32,Yes
-178,44,Female,Mumbai,47000,Silver,,9,630.55,no
-179,64,Male,Delhi,63000,Platinum,2022-04-11,8,1367.03,Yes
-180,42,Male,Pune,,Gold,2020-09-02,4,1250.55,Yes
-181,32,Female,,63000,Silver,2019-11-19,5,1033.38,Yes
-182,29,Female,Delhi,18000,Bronze,2019-02-13,1,659.45,No
-183,35,Female,Mumbai,64000,Silver,2021-02-28,4,2030.40,Yes
-184,41,Male,Mumbai,37000,Bronze,2023-08-27,1,1202.28,No
-185,35,Male,DELHI,52000,Silver,21/12/2021,6,1900.14,Yes
-186,39,Male,Mumbai,28000,Silver,2023-03-21,7,674.83,No
-187,28,Female,Lucknow,26000,Bronze,2020-06-12,5,856.59,Yes
-188,35,Male,Delhi,53000,Bronze,2022-12-07,5,1715.23,Yes
-189,54,Male,Bengaluru,77000,Gold,25/08/2023,7,1369.27,Yes
-190,45,Male,Bengaluru,59000,Bronze,2021-06-29,3,1557.01,No
-191,39,Female,Bengaluru,46000,Bronze,2023-09-19,2,399.40,No
-192,47,Female,Lucknow,51000,Gold,26-Sep-2023,7,731.00,No
-193,48,Female, Bengaluru ,76000,Gold,08-May-2020,5,1187.21,Yes
-194,51,Male,LUCKNOW,34000,Bronze,2023-10-07,1,1228.18,No
-195,42,Male,Lucknow,59000,Gold,06/01/2025,0,2194.54,No
-196,38,?,Delhi,64000,Gold,14-May-2023,6,3815.54,yes
-197,28,Male,Mumbai,44000,BRONZE,2019-06-28,4,908.64,Yes
-198,46,Male,Delhi,78000,Gold,2021-10-14,7,1818.57,Yes
-199,34,Female,delhi,39000,Silver,2021-09-24,6,1489.62,Yes
-200,48,Male,Bengaluru,44000,Gold,2022-06-24,4,307.35,No
-201,42,Male,Bengaluru,81000,Silver,2021-09-19,6,2515.03,Yes
-202,44,FEMALE,Delhi,76000,platinum,2020-07-08,6,2178.61,Yes
-203,53,male,Delhi,83000,Platinum,2024-05-18,7,3752.34,Yes
-204,57,Female,Bengaluru,66000,Silver,2019-07-22,6,683.32,Yes
-205,35,Female,Lucknow,52000,Bronze,2024-06-16,4,1059.90,No
-206,30,Female,Delhi,59000,Silver,2021-06-10,5,1352.09,YES
-207,30,Female,Mumbai,50000,Gold,2025-01-21,8,2007.49,Yes
-208,59,Female,Bengaluru,610000,Silver,2020-08-30,2,3807.79,YES
-209,50,Female,Lucknow,560000,Silver,07/10/2024,5,1437.50,No
-210,33,?,Bombay,51000,Silver,02/12/2021,3,1395.58,Yes
-211,34,Male,Delhi,51000,Bronze,01/06/2019,4,1142.58,No
-212,35,Female,Delhi,Rs 52000,gold,2022-08-03,7,795.32,Yes
-213,42,MALE,Pune,55000,Gold,2019-05-26,2,1982.89,Yes 
-214,18,Male, Mumbai ,44000,Silver,01-Aug-2021,10,1077.39,Yes
-215,40, Female,Lucknow,,Bronze,25-Aug-2019,2,738.35,Yes
-216,51,Male,Pune,69000,Silver,2023-09-07,6,1285.67,Yes
-217,43,Female,Delhi,48000,Bronze,2023-07-14,1,1293.61,No
-218,18,Male,Bengaluru,35000,Bronze,2022-06-01,2,1111.53,no
-122,30,Female,Mumbai,,Gold,20-Dec-2024,7,1389.24,Yes
-219,46,Female, Delhi ,46000,Silver,09/10/2023,4,1204.38,no
-220,41,Female,Delhi,47000,Gold,08/06/2020,1,3259.54,Yes
-221,32,Male,Mumbai,48000,Bronze,08-Jul-2021,4,618.00,No
-222,31,Male,Lucknow,25000,Silver,24/07/2021,2,425.73,No
-223,52,Female, Delhi ,59000,Silver,2025-04-12,10,3543.52,Yes
-224,44,Male,Mumbai,33000,Bronze,2019-09-14,2,609.41,No
-225,28,Female,Delhi,56000,Silver,09/07/2019,4,3952.99,Yes
-226,28,Male,Pune,27000,Bronze,2023-04-21,2,1970.99,Yes
-227,53, Male, Pune ,56000,Silver,2019-10-02,3,2706.04,No
-228,37,,Delhi,56000,Gold,2022-08-28,6,1426.98,Yes
-229,19,Female,Delhi,37000,Silver,2025-03-24,5,1102.99,No
-230,,Female,Delhi,61000,Silver,2021-07-02,5,1075.94,No
-231,47,Female,Bengaluru,42000,Gold,2025-06-04,6,1026.17,No
-232,29,female,Bengaluru,44000,Silver,2024-09-10,7,663.66,Yes
-233,30,,Bengaluru,36000,Bronze,03/09/2024,,674.37,No
-234,25,Female,Bengaluru,34000,Silver,2021-09-08,2,1087.77,No
-235,44,?,Pune,64000,Silver,2022-03-27,1,1056.46,Yes
-236,30,Female,Lucknow,39000,Bronze,13/05/2019,3,543.80,No
-243,999,Female,Pune,40000,Bronze,2021-12-04,3,1611.28,No
-237,53,Female,Pune,63000,Silver,2019-01-15,10,1025.93,Yes
-238,45,FEMALE,Lucknow,40000,Silver,03/05/2024,7,697.08,Yes
-239,49,Male,Pune,,Gold,2023-09-07,3,1471.93,Yes
-240,49,Male,Bombay,67000,Gold,2021-09-29,3,2173.06,Yes
-241,23,,DELHI,55000,Bronze,2024-09-13,1,842.43,No
-242,,Female,Pune,67000,Gold,2022-09-17,7,1108.67,No
-243,999,Female,Pune,40000,Bronze,2021-12-04,3,1611.28,No
-244,43,Male,pune,47000,Bronze,2021-09-22,2,1726.08,Yes
-245,23,MALE,Delhi,39000,Bronze,2024-11-23,0,1906.17,No
-246,25,Male,Bengaluru,190000,Bronze,27-Nov-2019,1,789.23,No
-247,40,Male,Bangalore,,Gold,2020-10-28,7,264.64,yes
-248,39,Female,Pune,53000,Bronze,19/01/2024,5,2108.30,
-249,27,Female,Bengaluru,39000,SILVER,2023-06-21,4,825.72,Yes
-250,30,Female,Mumbai,50000,Bronze,2021-01-04,2,1780.59,no
-251,39,Female,Pune,49000,Bronze,2019-05-30,1,410.45,No
-252,28,Female,New Delhi,Rs 47000,Silver,2021-09-05,4,1375.01,No
-253,31,Female,Pune,63000,Silver,12/05/2024,5,2671.38,Yes
-254,47,Female,bengaluru,39000,Silver,2021-08-13,4,782.45,No
-255,41,Male,Mumbai,52000,Gold ,2021-06-20,6,1055.13,Yes
-256,27,Female,Mumbai,35000,Bronze,06/01/2023,2,1434.96,No
-257,36,Female,Delhi,47000,Bronze,2019-02-20,3,2143.89,Yes
-258,18,Male,,22000,Bronze,2022-09-30,2,1556.76,No
-259,38,female,Delhi,"68,000",Gold,2024-05-28,5,2367.03,No
-260,26,Male,Delhi,18000,Bronze,2023-05-28,2,561.61,No
-261,39,F,Delhi,46000,Bronze,20/06/2023,1,1455.46,
-262,47,Male,Lucknow,62000,Silver,2020-10-02,6,584.66,Yes
-263,45,Female,Lucknow,26000,Bronze,2025-06-22,7,1159.17,Yes
-264,49,Female,Lucknow,38000,Bronze,,2,897.57,No
-265,36,Male,Bengaluru,52000,Silver,2021-11-02,1,2373.17,No
-266,24,Female,Mumbai,18000,Bronze,2023-03-25,2,130.07,No
-267,50,Male,delhi,85000,Gold,30/01/2023,2,2413.43,No
-268,39,male,pune,26000,Bronze,2022-04-09,3,829.29,No
-269,29,Male,Bengaluru,Rs 30000,Gold,2024-01-24,,1234.00,Yes
-270,39,Male,Delhi,51000,Gold,2020-03-05,8,927.65,Yes
-271,37,Male,Delhi,49000,Silver,03-Apr-2022,5,873.85,No
-272,42,Female,Lucknow,36000,Bronze,2022-11-24,2,409.71,NO
-273,44,Female,Mumbai,79000,Gold,23/11/2022,5,570.41,Yes 
-274,44,MALE,Bengaluru,43000,bronze,27/05/2023,4,1088.59,No
-275,150,Female,Delhi,70000,Gold,22/09/2021,6,849.61,Yes
-276,49,Male,Lucknow,46000,Gold,21/05/2025,4,1596.56,No
-277,23,male,Delhi,42000,Bronze,2025-02-12,4,1833.00,No
-278,39,,Delhi,"Rs. 36,000",Bronze,2025-03-22,5,1066.84,No
-279,39,Female,Lucknow,18000,Bronze,2022-03-17,2,606.07,No
-280,35,female,,55000,GOLD,2022-12-03,4,1171.63,Yes
-281,49,Female,Delhi,50000,Silver,13-Aug-2023,5,,Yes
-282,45,Male,Delhi,60000,Silver,2020-05-11,1,1891.87,Yes
-283,48,male,Bengaluru,39000,Bronze,2021-02-02,3,1857.60,No
-284,43,Female,Mumbai,58000,Bronze ,11/09/2023,1,854.00,No
-285,22,Male,Lucknow,37000,Bronze,2023-05-13,3,1940.72,Yes
-286,25,MALE,Lucknow,24000,Bronze,19-Jul-2021,2,1599.55,No
-287,42,Male,Lucknow,58000,Gold,18-Feb-2024,4,2461.79,Yes
-288,30,Male,Bengaluru,35000,Bronze,2021-07-20,4,1555.27,Yes
-289,55,Male,Pune,66000,Gold,12-Apr-2020,9,2837.04,yes
-290,45,Female,,63000,Silver,24-Dec-2021,0,2106.78,No
-291,42,Male,Lucknow,48000,Silver,2023-09-11,7,2086.53,Yes
-292,45,Male,Mumbai,35000,Bronze,23/01/2019,3,1845.95,No
-293,25, Female,Lucknow,20000,Bronze,2021-12-17,4,810.11,No
-294,18,Male,Lucknow,25000,Bronze,2021-10-20,4,511.22,No
-295,18,female,Pune,18000,Bronze ,2024-07-26,1,490.76,No 
-296,18,,Lucknow,27000,Bronze,01/07/2022,5,134.30,No
-297,46,Male,Bengaluru,54000,Bronze,27-Mar-2019,1,1295.89,No
-298,39,Male,Delhi,42000,Silver,30/05/2020,6,3329.35,Yes
-299,36,Female,Pune,42000,SILVER,2024-01-10,6,835.26,Yes
-300,35,Female,Lucknow,34000,Bronze,2023-12-02,3,456.91,
+Customer_ID,Age,Gender,City,Annual_Income,Membership,Signup_Date,Monthly_Visits,Avg_Order_Value,Satisfaction_Score,Discount_Pct,Distance_km,Days_Since_Last_Purchase,Purchased
+1,25,Female,Delhi,40000,Silver,02/01/2024,2,898.20,2.5,40.0,6.80,48,No
+2,32,Male,Mumbai,,Gold,2021-01-17,7,1374.51,2.5,6.7,8.76,16,Yes
+3,47,Female,Lucknow,85000,Gold,18-Oct-2019,5,2797.11,4.0,10.6,2.66,19,Yes
+4,,Male,Delhi,52000,Bronze,2019-08-01,1,387.33,2.6,17.0,4.73,19,No
+5,29,Female,Mumbai,46000,Silver,2019-04-17,3,1676.11,4.8,0.0,1.98,69,No
+6,51,Male,Lucknow,,Gold,2019-11-28,5,1102.17,3.1,0.0,1.44,1,Yes
+7,38,,Delhi,61000,Silver,2019-04-18,4,489.51,4.1,13.0,10.20,10,Yes
+8,23,Female,Mumbai,31000,Bronze,2020-08-29,1,645.34,4.5,9.1,3.14,3,No
+9,44,Male,Lucknow,72000,Gold,07/01/2022,6,1368.68,3.6,13.6,6.18,22,Yes
+10,35,Female,,58000,Silver,2022-01-09,1,4096.54,2.4,15.0,4.75,59,No
+11,27,Male,Delhi,39000,Bronze,2023-05-24,9,1340.63,3.8,6.2,0.33,20,No
+12,41,Female,Mumbai,69000,Gold,2024-11-27,5,2237.81,4.3,0.0,5.53,5,Yes
+13,39,Female,Delhi,57000,Silver,2024-01-25,4,1794.00,3.3,30.3,5.91,57,No
+14,32,Male,Lucknow,18000,Bronze,02/09/2021,1,,3.1,13.5,0.98,40,No
+15,18,Female,Mumbai,26000,Bronze,2022-11-25,6,584.20,0.0,12.0,10.41,6,No
+16,,Female,,69000,Silver,2021-10-19,5,2280.53,3.5,40.0,1.72,6,Yes
+17,18,Male,Bengaluru,"21,000",Silver,25/11/2021,3,552.18,4.3,6.1,11.48,47,No
+18,52,Female,delhi,70000,Gold,2022-10-12,6,912.64,4.1,11.0,9.15,29,Yes
+19,31,Male,lucknow,36000,Bronze,,3,1032.73,4.6,3.2,13.36,61,Yes
+20,35,female,Mumbai,29000,Silver,2024-09-10,4,2502.24,4.7,27.6,13.57,40,Yes
+21,37,Male,Delhi,46000,BRONZE,16-Nov-2021,2,1330.41,0.0,2.3,3.73,12,No
+22,34,Male,Lucknow,"Rs. 18,000",Bronze,08-Jul-2023,8,549.02,3.8,26.2,2.25,33,No
+23,35,Male,Lucknow,41000,Gold,2020-11-20,7,887.53,5.0,0.0,10.00,13,Yes
+24,22,Male,Bengaluru,18000,Bronze,2019-05-14,3,975.94,3.6,15.7,4.31,12,No
+25,50,Female,Delhi,86000,Gold,2022-01-20,2,1188.64,2.9,15.5,6.59,49,Yes
+26,42,Male,Delhi,49000,Bronze,10-Dec-2021,3,791.01,5.0,13.1,5.05,67,No
+27,47,Female,Delhi,48000,BRONZE,17/11/2024,2,1510.02,4.4,7.5,11.16,,No
+28,36,F,Mumbai,56000,Gold,2024-01-16,5,1410.76,4.1,0.0,4.81,9,Yes
+29,43,FEMALE,Bombay,48000,Silver,2019-09-16,2,793.22,3.6,2.8,17.43,56,No
+30,41,Male,Pune,59000,gold,,7,1788.99,3.4,0.0,11.66,39,Y
+31,45,Male,Mumbai,68000,Silver,2022-03-17,6,538.17,4.0,4.9,7.38,1,Yes
+32,53,Female,Delhi,62000,Gold,2019-04-16,7,998.10,4.5,9.4,3.96,1,Y
+33,18,Male,Bengaluru,Rs 33000,Bronze ,2021-06-18,1,1177.58,3.5,21.6,12.89,24,No
+34,34,Female,MUMBAI,62000,Silver,30/01/2020,2,2312.18,3.5,4.4,4.90,14,Yes
+35,25,Male,Delhi,"18,000",Bronze,2023-08-08,4,1496.22,2.4,22.6,15.43,11,No
+36,31,Female, Delhi ,42000,Bronze,2021-07-09,3,785.77,3.1,0.0,7.26,16,No
+37,57,Female,Delhi,,Platinum,17/03/2023,8,1100.88,5.0,0.0,18.21,18,Yes
+38,51,Male,Delhi,58000,SILVER,02-Nov-2021,6,,5.0,12.3,11.55,6,Yes
+39,26,Female,Delhi,37000,Bronze,2019-04-26,3,1567.08,2.7,5.2,4.11,14,No 
+40,35,Female,Bengaluru,58000,Bronze,2019-02-08,2,2227.64,2.1,3.8,16.81,59,No
+41,38,Male,Pune,41000,Silver,2022-09-06,7,1084.77,3.3,0.0,2.16,11,Yes 
+42,45,Male,Bengaluru,32000,Bronze,23-Feb-2025,7,1748.59,4.0,3.0,24.71,21,No
+43,33,Female,Pune,28000,Bronze,14-Jun-2022,3,2790.95,3.6,8.3,3.43,27,No
+44,43,,Delhi,74000,Gold,03-Nov-2019,6,982.99,5.0,0.0,7.56,3,Yes
+45,40,Male,Mumbai,53000,Bronze,2020-03-09,1,927.38,3.3,13.4,11.85,1,No
+46,18,Male,Delhi,32000,Bronze,2021-04-17,2,2410.77,3.6,0.0,9.02,43,N
+47,37,Female,Bengaluru,62000,Silver,2020-11-19,1,807.83,4.7,0.0,9.50,16,Yes
+48,45,male,Mumbai,33000,Bronze,2025-05-21,6,536.41,3.4,5.1,8.03,10,YES
+49,48,Female,Mumbai,71000,Gold,2025-03-09,5,2140.35,0.0,0.0,13.47,41,Yes
+50,43,Female,Bengaluru,33000,Bronze,18-Oct-2020,3,1005.13,3.9,0.0,4.55,42,No
+51,36,Male,Bengaluru,66000,SILVER,2024-10-26,0,656.70,4.7,0.0,6.80,14,No
+52,24,Female,Delhi,300000,Bronze,2021-04-27,5,345.38,4.0,0.0,2.12,42,Yes
+53,48,Female,Mumbai,63000,Gold,2020-04-12,3,1568.24,0.0,10.4,4.33,17,Yes
+54,47,Male,Delhi,51000,Silver,23-Jan-2024,5,1542.60,2.9,6.1,8.27,13,No
+55,21,Male,mumbai,46000,Silver,07/10/2020,2,399.05,4.5,0.0,3.66,10,Yes
+56,27,Male,Bengaluru,29000,Bronze,2025-06-24,4,655.64,3.9,0.0,"7,95",33,No
+57,45,Male,Mumbai,62000,Silver,2022-04-10,6,640.51,5.0,0.0,11.09,7,Yes
+58,44,Female,Bangalore,Rs 77000,Gold,24-Jul-2019,10,2246.45,3.8,0.0,6.52,17,Yes
+59,33,FEMALE,Bengaluru,47000,Silver,2023-12-11,8,1874.83,2.7,0.0,9.74,6,Yes
+60,55,Female,lucknow,72000,silver,2019-10-17,4,1526.27,0.0,2.9,4.42,71,Yes
+61,32,Male,Bengaluru,59000,Silver,2023-06-23,,1397.75,3.3,0.0,"7,87",17,Yes
+62,30, Female,Mumbai,36000,Silver,2019-12-10,3,974.90,5.0,1.3,2.23,15,No
+63,24,Female,Lucknow,25000,bronze,2022-08-29,2,539.74,4.0,11.0,3.07,17,Yes
+64,18,Female,bengaluru,36000,Silver,2021-10-05,3,777.47,3.6,0.0,2.88,19,No
+65,19,Male,Bengaluru,37000,BRONZE,2023-12-21,4,1119.30,2.9,13.4,9.86,14,No
+66,28,Male,Pune,35000,Silver,24/05/2019,6,1072.81,2.5,0.0,7.07,13,No
+67,21,Female,Lucknow,Rs 18000,Bronze,2019-09-07,4,963.84,3.2,7.4,15.04,112,No 
+68,46,Male,,49000,Silver,2020-05-24,2,2238.78,3.8,4.8,9.79,4,No
+69,23,Female,Bangalore,36000,Bronze ,30/05/2022,2,793.73,4.2,4.6,9.21,140,No
+70,34,Male,mumbai,"21,000",Bronze,25/11/2022,2,446.18,2.2,29.4,"12,07",101,No
+71,42,Female,Delhi,55000,Silver,24/03/2020,7,338.72,2.8,0.0,4.53,17,No
+72,26,Female,Pune,54000,Gold,12-Feb-2025,5,542.31,5.0,0.0,11.19,10,Yes
+652,30,Male,New Delhi,51000,Bronze,2019-02-22,1,2264.22,3.3,8.7,1.76,45,No
+73,34,,Mumbai,52000,Bronze,2023-07-28,0,,3.8,14.8,8.59,31,No
+74,18,Male,lucknow,"Rs. 50,000",Bronze,23/02/2019,1,2008.11,4.0,15.2,1.84,29,Yes
+75,32,Female,Lucknow,,Bronze,03/10/2023,2,690.25,4.3,22.9,2.55,132,No
+76,40,MALE,Delhi,34000,Silver,2024-06-01,6,1267.41,3.6,0.0,3.78,13,No
+77,40,female,Delhi,35000,Bronze,2021-05-21,3,722.17,0.0,0.0,17.23,19,No
+78,42,Female,Delhi,48000,Bronze ,2023-06-23,3,613.74,3.3,4.2,9.80,81,No
+79,27,Female,Delhi,36000,Silver,26-Mar-2019,,635.19,3.7,9.4,20.77,22,NO
+80,29,Male,Pune,39000,Bronze,2024-05-30,3,1169.43,3.0,0.0,2.23,,No 
+81,48,female,Delhi,66000,Gold,2023-05-22,5,2317.90,5.0,5.6,"1,50",3,Yes
+82,45,Male,Lucknow,18000,Bronze,2020-02-10,2,940.52,4.3,0.0,8.14,3,Yes
+83,41,Male,Pune,52000,Silver,06/11/2024,4,1361.23,2.7,20.5,4.73,2,No
+84,22,Male,Pune,50000,Bronze,12/09/2019,4,1040.21,2.7,15.8,3.49,46,Yes
+85,48,Male,Pune,53000,Gold,2024-10-09,12,2211.33,3.3,1.7,7.56,39,yes
+86,42,Female,pune,30000,Bronze,2022-12-12,3,1146.60,3.5,14.1,8.13,91,No
+87,37,Female,Lucknow,,Bronze,2019-06-06,4,1538.65,3.7,0.0,5.71,12,Yes 
+88,37,Female,Mumbai,43000,Silver,2023-01-11,8,1864.93,4.7,20.0,"6,52",75,Yes
+89,48,Male,Delhi,51000,Bronze,2019-06-04,2,3837.60,3.3,8.9,9.01,103,No
+90,20,?,Bengaluru,45000,Gold,2023-08-05,4,564.47,3.1,40.0,6.22,1,Yes
+91,38, Female,Delhi,33000,Bronze,2024-06-08,3,871.22,4.1,0.0,4.81,163,no
+92,30,Male,,28000,Silver,2024-07-26,5,,4.0,0.0,11.32,50,Yes
+93,54,Female,Bengaluru,58000,Bronze,2020-01-27,2,1505.29,4.5,5.8,3.90,16,Yes
+94,,Male,pune,61000,Gold,28/04/2024,9,586.47,4.5,12.9,12.35,1,Yes
+95,58,Female,Bengaluru,62000,Gold,27/05/2021,10,883.01,3.9,6.4,5.96,19,Yes
+96,37,Female,Mumbai,44000,Bronze,2020-03-05,1,1305.84,5.0,6.1,9.52,34,Yes
+97,24, Female,Delhi,45000,Bronze,2023-12-19,7,780.78,4.3,8.6,5.39,2,Yes
+98,47,Male,Mumbai,67000,Gold,2019-02-22,9,1408.42,0.0,17.2,6.15,18,Yes
+99,53,female,Lucknow,62000,Silver,2020-12-01,2,1074.24,4.0,0.0,9.98,35,Yes
+100,49,MALE,Delhi,53000,Bronze,27-Sep-2022,3,876.27,3.1,9.2,1.67,9,No
+101,48,Female,,,Bronze,2020-10-21,4,1963.86,2.7,0.0,3.56,28,No
+102,48,Male,Mumbai,81000,Platinum,2021-04-22,9,1417.73,5.0,22.6,1.80,35,Yes
+103,31,Male,Mumbai,47000,Silver,2023-03-30,4,939.89,3.9,11.9,1.05,23,No
+104,56,Female,Bangalore,66000,Silver,2023-12-16,4,553.78,3.2,16.9,7.44,121,No
+105,20, Female,Bengaluru,18000,Bronze,2021-06-22,2,728.24,4.4,0.0,1.84,90,No
+106,47,Female,Bengaluru,73000,Platinum,11/08/2023,9,1525.04,4.1,20.0,12.17,17,Yes
+107,39,Female,Bengaluru,59000,Silver,2022-06-25,4,1012.70,4.4,20.4,12.30,47,Yes
+108,36,Female,pune,70000,Bronze,19/06/2021,3,2301.35,2.2,14.0,8.94,1,Yes
+109,53,Female,Bengaluru,45000,Silver,2022-05-14,9,2212.88,3.2,13.2,3.79,4,Yes
+110,46,Male,Delhi,79000,Platinum,12/05/2019,8,1380.69,0.0,2.3,7.99,33,Yes
+111,49,Female,Bengaluru,57000,Bronze,2020-06-05,3,451.94,3.8,2.2,3.35,14,Yes
+112,30,,Bengaluru,58000,Silver,2021-06-25,4,1188.35,3.7,26.5,12.84,154,No
+113,47,Male,Lucknow,40000,Bronze,2020-03-04,1,568.29,4.5,33.3,18.86,32,No
+114,40,Female,Bengaluru,53000,Silver,2024-05-01,3,1912.23,2.5,8.9,5.06,36,No
+115,,male,pune,29000,Bronze,2019-08-02,3,309.68,3.1,22.3,6.66,108,No
+116,47,,Mumbai,72000,Silver,16-Aug-2024,6,574.15,4.1,0.0,11.08,11,Yes
+117,33,Male,Pune,18000,bronze,25-Dec-2019,6,841.51,4.0,20.2,5.08,4,No
+118,35,Male,Delhi,53000,Bronze,2022-05-26,4,2149.66,4.9,0.0,0.69,25,Yes
+119,31,Male,Delhi,54000,Silver,10/11/2019,5,2695.41,4.3,13.3,10.07,60,Yes
+120,30,male,Pune,58000,Bronze,11-Jan-2021,0,1896.78,3.4,8.9,3.75,29,Yes
+121,51,Female,Delhi,76000,Gold,2019-12-04,11,1403.93,1.9,0.0,6.97,3,Yes
+122,30, Male,Delhi,42000,bronze,2022-02-27,3,1611.22,3.9,0.0,4.80,4,No
+379,28,,Delhi,,Bronze,31/05/2022,3,,3.3,7.7,4.21,24,No
+123,35,Male,MUMBAI,33000,Bronze,2023-06-19,3,553.77,3.7,0.0,14.81,28,No
+124,48,Male,Bengaluru,73000,Gold,10/10/2023,7,1298.14,4.2,12.9,21.16,19,Yes
+125,24,male,Lucknow,34000,Bronze,20-Dec-2024,2,821.98,3.8,0.0,6.10,11,Yes
+126,26,Female,Bengaluru,,Bronze,2019-04-06,3,959.87,2.9,6.8,3.59,8,No
+127,,Female,Delhi,590000,Gold,01/12/2021,5,1332.81,4.5,29.6,5.22,4,Yes
+128,33,Male,Delhi,88000,Platinum,07/11/2023,11,3782.74,4.4,0.0,18.45,9,Yes
+129,34,Female,Delhi,44000,Silver,2020-03-07,2,630.76,3.9,0.0,1.11,6,No
+130,47,Male,Pune,59000,Gold,2020-05-04,14,1068.28,3.8,12.7,7.34,2,Yes
+131,29,,lucknow,,Bronze,28-Mar-2021,6,507.87,4.0,22.2,6.73,6,No
+132,60,FEMALE,Mumbai,94000,Platinum,22/07/2020,7,2339.30,4.1,0.0,12.41,19,Yes
+133,36,Female,Pune,52000,SILVER,2021-05-31,3,1709.85,2.3,0.0,8.75,34,No 
+134,48,Female,Bengaluru,59000,Silver,2020-12-03,5,1206.68,3.6,9.1,2.23,12,Yes
+135,42,Female,Lucknow,66000,Silver ,12-Feb-2019,4,1428.89,3.4,12.7,5.92,59,No
+136,37,Male,Delhi,36000,Bronze,22-May-2020,6,3386.65,3.0,0.0,12.13,2,
+137,26,Female,Delhi,32000,BRONZE,30/05/2025,3,820.58,2.7,20.8,5.32,54,No
+138,45,Male,Delhi,"65,000",Gold,2023-06-11,11,2015.33,4.2,7.3,4.46,2,Yes
+139,45,Female, Delhi ,69000,Gold,2019-10-04,7,646.37,4.0,0.0,9.13,31,Yes
+140,32,,Delhi,47000,Bronze,15/04/2020,5,727.43,3.9,3.5,4.78,,No
+141,40,Male,lucknow,50000,Gold,03/05/2024,6,602.51,3.4,2.5,4.14,48,No
+142,38,male,Mumbai,49000,Gold,2024-08-11,7,1643.76,3.2,0.0,9.41,6,Yes
+143,120,Male,Mumbai,18000,Bronze,2024-04-19,4,1283.79,0.0,9.9,7.98,1,No
+144,-35,Male,Lucknow,46000,Gold,05-Feb-2020,,788.03,3.1,6.0,13.43,11,No
+145,36,Female,Mumbai,65000,Gold,2019-10-09,4,1907.11,4.2,0.0,5.38,37,Yes
+146,45,Female,Delhi,48000,GOLD,2023-07-01,4,1540.77,4.5,0.0,7.49,6,Yes
+147,,MALE,Mumbai,18000,Bronze,25/04/2024,3,956.15,4.7,0.0,11.14,21,No
+148,39,Male,Bengaluru,52000,Gold,2021-11-21,7,1293.43,2.9,0.0,13.46,19,YES
+149,19,Male,Bengaluru,18000,Bronze,13/07/2023,1,857.42,3.6,6.8,1.76,131,No
+150,25,Male,Lucknow,230000,Silver,28-Jun-2021,5,473.95,2.7,0.0,5.14,6,No
+151,26,,Pune,18000,Bronze,13/07/2020,3,533.77,0.0,1.0,,8,No
+152,50,M, Lucknow ,43000,Silver,20/05/2022,13,897.35,4.3,0.0,2.47,4,Y
+153,48,M,pune,Rs 67000,Gold,2019-04-07,8,2073.95,3.1,0.0,5.03,8,Yes
+154,53,Female,Delhi,64000,gold,30/06/2019,9,1675.78,3.8,0.0,5.81,2,Yes
+155,30,,Delhi,38000,Bronze,2022-12-27,2,1674.73,4.3,0.0,4.04,28,No
+156,35,Female,Mumbai,53000,Gold,17-Jul-2023,4,3291.41,4.2,22.7,0.98,72,Yes
+157,46,Male,Pune,78000,Platinum,05-Oct-2022,3,560.32,0.0,0.0,1.61,52,Yes
+158,51,Male,Bengaluru,64000,Silver,2023-07-25,5,2204.95,3.4,9.6,6.75,47,No
+159,38,Male,Delhi,33000,Bronze,11-Nov-2024,5,1721.64,2.7,0.0,1.27,45,No
+160,48, Male,Bengaluru,64000,Silver,2019-12-07,3,2462.75,4.8,0.0,8.33,8,No
+161,27, Female,Delhi,21000,Bronze,27-Jan-2024,1,1272.30,2.7,0.0,8.38,1,No
+162,,Male,Delhi,48000,Bronze,2019-11-30,3,620.83,2.4,26.2,6.04,32,Yes
+163,27,Male,Mumbai,58000,Gold,08-Jan-2022,5,3501.27,3.7,0.0,7.71,58,Yes
+164,29,Male,Mumbai,39000,Bronze,20/07/2022,2,1436.24,3.8,6.3,9.94,61,No
+165,53,Male,Mumbai,"81,000",Silver,2021-06-17,5,4743.61,3.5,16.4,3.80,128,Yes
+166,53,Female,Delhi,69000,Gold,01-Dec-2020,7,1636.20,4.0,0.0,"8,46",1,Yes
+167,40,Female,Delhi,48000,Gold,2023-09-02,5,1042.75,4.4,0.0,10.99,,No
+168,39,Male,PUNE,39000,Gold,2021-08-16,,602.21,5.0,21.1,8.31,94,No
+169,26,female,BENGALURU,20000,Bronze,,5,1172.55,3.7,1.6,2.42,8,No
+170,50,Male, Delhi ,83000,Platinum,04-May-2021,2,1515.97,2.9,0.0,3.92,41,Yes
+171,60,Female,Pune,75000,Silver,2021-05-13,6,1920.31,2.5,5.5,"2,81",3,Yes
+172,18,Male,Pune,18000,Bronze,2023-12-31,3,679.23,3.0,12.4,17.37,13,No
+173,37,Female,Pune,38000,Bronze,2023-07-20,1,1125.54,3.2,8.5,8.75,10,No
+174,27,Male,Pune,31000,Bronze,01/11/2020,2,745.25,4.2,27.4,2.60,5,Yes
+175,,Male,Delhi,,Silver,2022-07-04,7,844.74,4.1,16.8,10.61,22,No
+176,52,Female,Mumbai,51000,Gold,11/02/2024,3,920.92,0.0,29.4,6.65,49,Yes
+177,18,Female, Bengaluru ,42000,bronze,07-Sep-2020,2,1826.65,3.4,0.0,8.93,59,No
+178,44,Female,Mumbai,68000,gold,2020-03-16,10,2987.56,4.9,2.6,"6,30",24,yes
+179,64,MALE,Mumbai,92000,Platinum,04/07/2022,9,1803.48,4.2,0.0,9.43,9,Yes
+180,42,Female,lucknow,,Silver,2022-05-02,,541.82,3.3,0.0,4.44,47,No
+181,32, Female,Delhi,48000,Bronze,2024-08-03,4,366.80,0.0,0.0,8.93,40,No
+182,29,Female,Mumbai,35000,Silver,2022-12-01,3,991.93,3.9,0.0,17.73,23,No
+183,35,Female,Delhi,69000,silver,,3,361.57,4.9,24.1,12.74,7,Yes
+184,41,Female,Bengaluru,54000,Silver,10-Oct-2023,3,703.82,4.2,14.8,12.28,66,No
+185,35,Male,Mumbai,64000,Silver,16/06/2023,6,1858.49,4.5,32.6,"14,02",1,Yes
+186,39,Female,Mumbai,43000,Bronze,2021-10-04,4,1396.27,4.7,8.0,14.74,53,N
+187,28,Male,Bengaluru,40000,Silver,2024-05-15,1,1287.19,0.0,8.4,3.52,83,No
+188,35,Male,Lucknow,50000,Bronze,25/04/2019,2,645.87,3.3,0.0,4.13,9,No
+189,54,M,Pune,50000,Platinum,2023-03-06,8,1380.58,0.0,0.0,4.21,20,Yes
+190,45,M,Mumbai,49000,Bronze,17/04/2021,7,1424.22,2.4,0.0,31.42,4,No
+191,39, Female,Lucknow,38000,Bronze,13-May-2023,6,1199.11,3.6,3.0,16.07,18,No
+675,27,Female,Lucknow,"47,000",Silver,03/03/2021,5,,2.4,37.2,4.23,16,Yes
+192,47,Male,Pune,38000,Bronze,2023-05-18,3,1586.30,2.3,1.6,9.64,54,No
+193,48,Female,PUNE,69000,Platinum,05-Dec-2021,5,1139.37,2.8,12.7,6.74,4,Yes
+194,51,Male,Bombay,65000,Silver,2023-01-31,3,839.76,0.0,0.0,"11,87",33,Yes
+195,42,Female,Mumbai,79000,Platinum,19-Apr-2022,10,2150.31,4.2,0.0,9.83,13,Yes
+196,38, Male,Mumbai,47000,Bronze,2025-03-31,6,1067.77,4.4,13.5,6.38,66,No
+197,28,F,Mumbai,50000,Bronze ,13/03/2022,6,1004.74,4.2,0.0,7.66,2,Yes
+198,46,female,Pune,70000,Silver,,3,481.41,0.0,6.0,16.12,35,Yes
+199,34,female,Bengaluru,43000,Silver,11/05/2025,12,909.39,3.4,0.0,3.51,1,Yes
+200,48,Female,Mumbai,63000,gold,31-May-2025,,1982.34,4.5,0.0,8.12,15,Y
+201,42, Female, Pune ,53000,Bronze,2020-08-12,2,847.62,2.7,8.2,11.57,52,No
+202,44,,Bengaluru,65000,Silver,03-Oct-2019,3,2355.44,3.7,0.0,5.74,22,Yes
+203,53,Female,,75000,Silver,2019-08-30,4,2038.89,0.0,3.8,,25,Yes
+204,57,Male,Delhi,70000,Silver,2019-04-14,2,1779.88,3.8,1.9,4.43,7,Yes
+205,35,Female,Mumbai,710000,Platinum,2023-06-01,9,2772.42,3.1,28.1,3.92,2,Yes
+206,30,male,Bengaluru,42000,Bronze,19/12/2019,3,713.17,0.0,0.0,11.00,6,No
+207,30,Female,Pune,18000,Bronze,2021-02-04,2,,0.0,24.6,11.31,,Yes
+208,59,M,Pune,72000,Silver,24/03/2022,2,3131.67,2.9,20.6,3.57,88,No
+209,50,Male,Bengaluru,64000,Platinum,11-Oct-2022,7,,3.7,3.2,6.84,23,Yes
+210,33,Female,Mumbai,Rs 51000,Silver,07/10/2022,3,1412.04,4.0,32.0,9.79,1,Yes
+211,34,male,Delhi,50000,Gold,11-Sep-2023,8,,4.3,0.0,12.35,51,Yes
+212,35,Male,Bengaluru,18000,Bronze,2020-10-04,4,1291.68,3.8,9.7,15.60,4,Yes
+213,42,Female,Lucknow,63000,Silver,2025-02-26,1,514.00,2.6,24.0,3.79,3,Yes
+214,18,Female,Mumbai,44000,Silver,02/12/2019,5,865.37,3.3,2.0,3.21,18,Yes
+215,40,Female,Mumbai,64000,Gold,2025-01-13,8,2542.17,0.0,0.0,13.20,11,Yes
+216,51,Female,Bengaluru,59000,Silver,26/05/2023,,1816.25,2.6,7.8,9.94,4,No
+217,43,Male,Bengaluru,47000,Silver,2021-11-28,5,1403.91,3.0,0.0,8.14,2,No
+218,18,Male,Bengaluru,45000,Silver,25-Mar-2023,2,1844.61,5.0,11.4,12.86,6,Yes
+219,46,Male,Mumbai,76000,Silver,2020-05-03,4,2255.53,0.0,0.0,4.70,85,Yes
+220,41,Female,Mumbai,41000,Silver ,2021-05-10,5,1367.28,3.1,0.0,4.90,31,Yes
+221,32,Female,Delhi,35000,Silver,2020-05-30,1,1280.37,3.2,0.0,11.86,19,No
+222,31,Female,Delhi,59000,Gold,2019-06-09,6,805.43,4.1,16.4,8.79,12,Yes
+223,52,Female,Pune,66000,Gold,2019-07-26,6,1333.29,3.3,16.8,"1,67",13,Yes
+224,44,Male,MUMBAI,73000,Platinum,2020-08-25,9,1136.91,3.7,0.0,2.35,38,Yes
+225,28,?,Lucknow,18000,BRONZE,2023-09-13,4,1516.90,3.5,16.6,7.43,10,No
+226,28,Male,Bengaluru,56000,Bronze ,2019-12-11,3,1585.77,4.4,8.4,19.67,63,Yes
+227,53,Female,Delhi,41000,Bronze,16/01/2019,,1983.82,3.2,1.5,26.50,33,No
+228,37,male,Delhi,42000,silver,2023-06-16,4,2378.96,2.2,0.0,0.77,13,No
+229,,Female,Mumbai,18000,Bronze,2019-04-28,2,1234.31,4.6,0.0,9.72,50,no
+230,38,Male,Pune,47000,Bronze,25/01/2020,4,1239.17,4.4,15.4,9.56,47,yes
+231,47,Male,Delhi,47000,Silver,2022-10-08,4,1196.35,3.6,0.0,27.60,,No
+232,29,Female, Bengaluru ,46000,Silver,2025-01-06,2,1669.10,5.0,24.9,6.63,3,Yes
+233,30,Female,Lucknow,21000,Bronze,26/10/2019,2,,3.4,15.8,8.64,18,No
+234,25,Female,Pune,46000,bronze,24-Jun-2019,0,307.50,4.6,0.0,8.66,211,No
+235,44,Male,Mumbai,63000,Gold,2021-07-27,4,2138.40,3.6,15.0,7.91,35,Yes
+236,30,Female,lucknow,38000,Bronze,21/03/2021,4,757.07,2.6,0.0,3.18,3,Yes
+237,53,MALE,Delhi,68000,Gold,2020-10-22,6,3127.29,3.4,0.0,12.40,16,Yes
+238,45,Male,Bengaluru,81000,Platinum,2022-11-22,5,1616.91,2.1,11.1,11.53,43,Yes
+239,49,Female,Bengaluru,75000,Gold,2022-12-13,5,1883.53,0.0,5.1,15.06,13,Yes
+240,49,,Bengaluru,60000,Gold,01/09/2023,8,1317.86,3.6,0.0,3.76,34,Yes
+241,23,Female,Bengaluru,38000,Bronze,2020-03-08,5,685.12,4.4,0.0,18.81,12,Yes
+242,58,Male,Mumbai,Rs 72000,Gold,,3,2676.76,2.9,0.0,4.54,10,Yes
+243,37,,Mumbai,68000,SILVER,06/03/2021,5,1099.51,3.0,10.0,8.20,24,Yes
+244,43,Male,Mumbai,56000,Silver,12/08/2023,5,217.44,4.0,0.0,10.24,16,Yes
+245,23,Male,Mumbai,30000,Bronze ,2025-02-17,3,961.65,4.1,10.9,2.25,51,No
+246,25,,Bengaluru,49000,Silver,22-Jul-2020,3,576.93,5.0,0.0,1.48,35,Yes
+247,40,Male,Mumbai,72000,Gold,2019-01-18,10,1620.97,4.0,5.6,4.20,22,yes
+248,39,Female,Delhi,50000,Bronze,2021-08-30,5,505.91,2.6,18.2,3.89,40,No
+249,27,Male,mumbai,51000,Silver,11/09/2020,2,2590.49,3.2,0.0,1.06,52,Yes
+250,30,Male,Pune,44000,SILVER,2020-01-29,5,1403.87,3.9,0.0,3.94,1,Yes
+251,39,Female,Bengaluru,45000,Bronze,2023-02-21,4,1656.72,5.0,28.5,4.35,5,Yes
+252,28,Female,Delhi,51000,Silver,2019-03-14,3,582.96,4.6,0.0,9.27,29,Yes
+253,31,Male,Lucknow,18000,Bronze,11-Feb-2022,3,855.88,4.3,0.0,2.81,32,No
+254,47,Male,Delhi,77000,Gold,2024-03-10,10,1291.09,4.6,2.9,7.30,3,Yes
+255,41,Female,Mumbai,"Rs. 71,000",Gold,2023-12-24,4,878.75,3.8,0.0,9.49,13,Yes
+256,27,Female,Mumbai,67000,Silver,2021-03-16,3,826.01,4.0,15.6,4.10,46,Yes
+257,36,Male,Bengaluru,37000,Bronze,2021-11-29,2,596.15,3.3,0.0,,96,No
+258,18,Female,Mumbai,26000,Bronze,2024-02-17,1,469.04,0.0,3.3,12.62,20,no
+259,38,Female,Pune,"Rs. 40,000",Bronze,2019-03-19,2,1392.38,3.5,0.0,21.21,51,No
+260,26,Female,,25000,Bronze,18/01/2020,5,1564.01,3.1,18.9,12.26,6,No
+261,39,Female,Delhi,27000,Bronze,05-Jan-2024,1,897.30,0.0,0.0,5.28,23,No
+262,47,Male,Lucknow,45000,silver,20-Dec-2019,2,1100.61,5.0,12.7,4.63,131,Yes
+263,45,MALE,Bengaluru,60000,Gold,2021-10-20,5,1445.68,4.3,5.1,"2,26",16,Yes
+264,49,Male,Delhi,45000,Bronze,2021-03-22,2,1537.63,3.6,0.0,1.57,8,N
+265,36,Male,Lucknow,18000,bronze,2023-12-31,3,1126.50,4.3,13.1,13.56,15,No
+266,24,Male,Delhi,36000,Silver,2020-07-17,7,1167.01,4.0,2.3,6.82,,Yes
+181,32, Female,Delhi,48000,Bronze,2024-08-03,4,366.80,0.0,0.0,8.93,40,No
+267,50,Female,lucknow,50000,Bronze,14/05/2020,4,2688.61,3.3,9.3,6.87,12,No
+268,39,Male,Mumbai,41000,Bronze,2022-05-06,1,514.03,3.5,7.7,4.36,174,No
+269,29,Male,Mumbai,39000,Silver,19-Nov-2024,4,732.80,0.0,0.0,"5,12",2,Yes
+270,39,Female,Mumbai,71000,Gold,15/01/2021,5,1324.89,4.3,24.1,4.63,1,Yes
+271,37,Female,MUMBAI,,GOLD,2023-07-01,6,2297.58,2.8,2.0,9.91,38,Yes
+272,42,Male,Pune,38000,Gold,2024-11-19,6,1253.21,3.5,0.0,"12,64",8,Yes
+273,44,Male,Bengaluru,78000,Gold,08/06/2020,3,,5.0,10.4,2.20,14,Yes
+274,44,MALE,Delhi,60000,Bronze,2023-06-23,1,1325.08,4.8,18.9,6.42,118,Yes
+275,46,Female,Mumbai,88000,SILVER,2025-05-03,7,1144.55,2.7,0.0,8.57,6,Yes
+276,49,Male,Mumbai,80000,Platinum,30/12/2023,10,,0.0,18.4,4.88,8,Yes
+277,23,,Bengaluru,50000,Silver,23/08/2020,9,795.52,5.0,9.1,16.36,9,yes
+278,39,Male,Bangalore,"Rs. 42,000",Bronze,2022-01-03,3,918.24,3.4,0.0,22.94,17,No
+279,39,Male,Bengaluru,52000,Silver,06/06/2025,8,2558.03,4.2,0.0,12.43,12,Yes
+280,35,Female,Bengaluru,Rs 60000,GOLD,25-Feb-2021,4,2313.57,4.7,0.0,4.63,32,Yes
+281,49,Male,Bengaluru,61000,Gold,23/10/2019,8,904.98,2.2,0.0,3.40,9,N
+282,45,F,Lucknow,66000,Gold ,26/09/2024,8,835.84,3.5,7.4,5.04,7,Yes
+283,48,Male,Mumbai,66000,Silver,25/02/2024,7,1985.83,2.5,16.7,4.61,30,No
+284,43,Female,Bengaluru,77000,Gold,2024-05-26,4,2053.16,4.4,14.7,5.23,34,Yes
+285,22,Male,Bengaluru,25000,Bronze,13/07/2022,5,592.74,4.2,0.0,"5,89",3,No
+286,25,Male,Delhi,430000,Silver,05-Mar-2022,4,2311.80,3.5,4.2,14.17,4,no
+287,42,male,Bengaluru,76000,Silver,04/08/2021,2,881.44,0.0,4.0,5.08,6,Yes
+288,30,Male,DELHI,23000,Bronze,2019-10-27,2,828.48,3.3,0.0,7.01,18,No
+289,55,Male, Mumbai ,50000,Platinum,2023-03-01,7,1178.57,3.2,0.0,8.62,22,Yes
+290,45,Female,Delhi,43000,Silver,2020-10-29,8,2215.68,3.6,19.1,10.73,62,Yes
+291,42,Male,Pune,Rs 63000,Gold,10/02/2025,3,1065.18,4.1,2.4,8.05,24,Yes
+292,45,Female,,58000,Silver,2022-01-25,3,,4.4,4.7,5.16,78,No
+293,25,Male,Mumbai,24000,Bronze,2024-09-07,3,1501.73,3.2,0.0,4.76,43,NO
+294,18,Male,Lucknow,18000,Bronze,06-Feb-2020,3,2273.71,4.2,10.3,24.41,1,No
+295,18,Male,Delhi,18000,Bronze,2025-06-08,3,308.70,4.4,12.8,18.18,11,No
+296,18,male, Pune ,18000,Bronze,07-Apr-2019,5,497.60,4.1,0.0,11.68,5,No
+297,46,Male,Mumbai,47000,silver,2024-05-04,3,1059.09,3.6,3.0,5.32,102,No
+298,39,Female,Mumbai,56000,Silver,16/11/2022,9,859.98,3.9,0.0,3.70,6,Yes
+299,36,Female,Pune,48000,Silver,13/12/2022,6,1255.67,4.6,0.0,3.42,7,yes
+300,35,Male,Mumbai,28000,Bronze,2023-08-11,3,1485.01,2.9,5.9,8.57,13,No
+301,21,Female,New Delhi,35000,Bronze,2022-07-11,3,1228.19,4.5,2.2,9.66,95,No
+302,31,Female,Delhi,43000,Gold,10/05/2022,2,519.90,4.2,12.9,5.07,66,Yes
+303,42,Female,Delhi,"57,000",Gold,2022-06-05,4,844.44,3.2,0.0,5.98,5,No
+304,37,Female,Bengaluru,56000,Gold,20/03/2024,4,1914.83,3.9,14.9,10.94,137,No
+305,46,Female,Mumbai,58000,Bronze,2020-05-24,1,646.30,4.2,1.5,6.09,94,No
+306,43,Female,Bengaluru,46000,Silver,2020-05-30,1,1234.21,4.3,23.4,4.62,8,Yes
+307,41,M,Delhi,,Bronze,2024-01-01,,658.01,3.5,0.0,5.52,7,Yes
+308,47,Male,Bengaluru,53000,Silver,2023-12-11,3,856.58,3.8,0.0,"1,00",56,No
+309,21,Female,Mumbai,Rs 21000,Bronze,2020-01-01,1,1127.89,0.0,0.0,12.06,25,No
+310,42,Female,Mumbai,74000,SILVER,21-May-2024,3,1777.11,4.9,4.2,4.31,55,Yes
+311,36,Male, Lucknow ,37000,Bronze,2022-07-08,4,1416.96,5.0,0.0,4.91,2,Yes
+312,37,Female,Lucknow,37000,Silver,07/06/2024,4,331.17,3.8,4.6,11.50,26,No
+313,32,M,Delhi,41000,Silver,2021-05-16,2,659.10,4.7,0.0,3.94,35,YES
+314,23,Female,Lucknow,18000,Bronze,2023-09-12,2,665.61,2.5,0.0,1.64,10,No
+315,28,Female,Mumbai,"Rs. 24,000",BRONZE,2021-03-31,2,634.88,4.2,7.6,12.82,17,Yes
+316,60, Male,Bengaluru,82000,Gold,21-Feb-2021,7,1557.79,3.1,9.1,3.66,5,Yes
+317,36,Male,MUMBAI,62000,Platinum,24-Oct-2020,8,1555.36,4.2,0.0,5.21,29,Yes
+318,35,Female,Mumbai,46000,Silver,02-Nov-2023,2,771.87,4.0,0.0,4.27,,No
+319,53,Female, Mumbai ,58000,GOLD,2024-07-27,7,1420.65,4.5,0.0,0.32,79,Yes
+320,44,Female,Lucknow,"65,000",Silver,2024-11-29,4,1238.54,3.2,26.9,8.34,10,Yes
+321,43,Male,Mumbai,Rs 75000,Platinum,22/02/2022,6,1290.71,4.2,13.0,8.32,12,Yes
+322,43,Female,Pune,30000,Bronze,2025-06-17,6,457.30,3.7,7.4,3.24,12,Yes
+323,31,Male,Mumbai,41000,Bronze,16/02/2019,5,995.38,2.7,0.0,0.97,48,N
+324,39,Male,Delhi,67000,Silver,2022-05-20,5,1839.02,4.7,22.3,6.99,22,Yes
+325,29,Female,Delhi,Rs 39000,Bronze,07/12/2020,4,1380.33,5.0,0.0,5.53,6,Yes
+326,31,Female,Mumbai,58000,Platinum,04-Mar-2024,,1443.52,4.6,39.6,1.31,28,Yes
+327,44,Female,Lucknow,43000,Silver,01/04/2022,7,942.33,4.4,9.2,9.27,13,No
+328,42,FEMALE,Mumbai,18000,Silver,2024-05-23,4,1077.37,3.1,9.1,"22,64",14,No
+329,49,Female,Delhi,55000,Gold,2020-03-31,8,1881.63,4.2,0.0,8.13,18,Yes
+271,37,Female,MUMBAI,,GOLD,2023-07-01,6,2297.58,2.8,2.0,9.91,38,Yes
+330,60,Female,Mumbai,"Rs. 99,000",Platinum ,14/11/2019,4,2914.15,3.4,0.0,1.60,45,Yes
+331,55,Male,Delhi,44000,bronze,27/02/2020,2,1269.48,2.1,3.1,11.60,1,No
+332,34,Male,Mumbai,28000,Bronze,2019-02-08,4,,3.7,1.0,4.33,38,no
+333,24,F,Mumbai,18000,Bronze,28/08/2023,2,517.32,3.1,0.0,10.14,3,No
+334,55,Female,Bengaluru,Rs 54000,Silver,26-Jun-2024,5,1201.73,3.3,4.2,15.24,98,No
+335,37,Male,LUCKNOW,55000,Silver,2023-07-11,2,2418.48,3.4,0.0,5.49,10,No
+336,28,Male, Mumbai ,51000,Gold,2023-08-15,9,1672.29,3.7,5.9,12.83,8,Yes
+337,70,Male,mumbai,76000,Silver,2019-10-29,4,802.81,3.0,4.5,18.03,57,No
+338,35,Male,Bengaluru,39000,Bronze,2021-02-28,2,446.46,3.0,28.9,5.95,5,No
+339,51,Female,Delhi,56000,Bronze,06/10/2021,4,796.96,0.0,15.7,4.83,61,No
+340,50,Female,Mumbai,,Platinum,2021-02-19,4,2065.26,2.1,33.3,7.93,11,Yes
+341,39,M,Pune,58000,Gold,2019-03-11,2,947.28,3.6,11.6,7.15,1,Yes
+342,42,Male,Mumbai,53000,Silver,2019-04-12,8,2639.54,3.6,0.0,15.19,10,Yes
+343,66,Female,Delhi,74000,Gold,2020-06-04,3,5082.54,4.0,17.5,"2,52",20,Yes
+344,35,MALE,Mumbai,44000,Silver,2022-08-31,1,334.69,2.9,16.1,4.86,19,NO
+345,42,Female,Mumbai,61000,Gold,21-Aug-2022,9,1749.32,4.7,11.7,1.60,12,Yes
+346,42,M,Bengaluru,54000,Gold,2020-03-22,4,1093.21,4.7,0.0,15.40,12,Yes
+347,45,male,Lucknow,66000,Bronze,2023-10-08,4,3094.73,3.0,0.0,6.68,59,No
+348,34,Male,Lucknow,36000,Bronze,28-Jun-2024,3,911.17,4.0,17.4,6.27,47,N
+349,36,Female,Delhi,48000,Gold,15/07/2022,11,1276.90,3.2,0.0,3.04,12,Yes
+350,18,Female,Delhi,Rs 21000,Bronze,2019-02-25,2,729.51,1.4,2.5,7.24,67,No
+351,47,Female,Pune,70000,Silver,2019-07-08,4,1182.86,3.6,6.0,"9,92",25,No
+352,38,Female,Bengaluru,65000,silver,06-Oct-2021,6,1139.03,4.0,0.0,3.33,2,Yes
+353,23,Male,lucknow,21000,Bronze,01/11/2022,5,1326.51,0.0,5.6,7.17,75,No
+354,35,Female,Pune,48000,Gold,2021-12-06,3,621.75,4.1,4.8,5.75,5,Yes
+355,53,Female,Mumbai,54000,Silver,2023-02-06,3,994.78,3.1,0.0,7.18,52,No
+356,35,Female,DELHI,43000,Bronze,19/08/2019,0,1701.62,2.7,16.8,2.03,16,No
+357,33,Female, Bengaluru ,18000,Bronze,2025-04-26,2,2061.90,2.1,0.0,5.65,18,No
+358,19,Male,Bengaluru,,bronze,2020-08-20,0,2445.26,3.3,0.0,7.09,103,No
+359,42,Female,Delhi,63000,Platinum,28/03/2020,9,2027.34,4.1,0.0,6.97,31,Yes 
+360,18,Female,Delhi,18000,Bronze,2024-10-03,3,933.56,3.7,0.0,2.19,11,No
+361,42,Male,Lucknow,51000,Bronze,2020-07-17,4,1057.22,3.1,3.2,22.90,27,No
+362,26,Female,Delhi,"Rs. 40,000",Bronze,,2,4065.94,2.2,10.4,5.35,39,No
+363,31,Female,lucknow,50000,SILVER,2023-09-13,1,2080.40,4.2,0.0,7.33,39,Yes
+364,47,?,Bengaluru,,Bronze,14/05/2019,2,1158.50,3.6,7.9,2.21,36,NO
+365,32,female,Mumbai,36000,Silver,25/01/2024,2,407.03,3.8,16.2,1.66,34,Y
+366,68,Female,Bengaluru,109000,Platinum,2023-02-14,8,2178.39,3.6,16.3,6.43,17,Yes
+367,31,Male,Bengaluru,29000,Bronze,2020-04-08,3,966.12,3.1,24.4,"5,89",,Yes
+368,39,F,Mumbai,70000,Silver,15/06/2022,2,1177.14,3.9,0.0,7.25,24,Yes
+369,41,Male,Bengaluru,57000,Gold,03-Mar-2022,11,864.87,3.1,0.0,"2,43",7,Yes
+370,20,Female,Mumbai,40000,Bronze,06/06/2022,1,1147.20,2.4,0.0,6.94,36,No
+371,41,Male,Pune,49000,Silver,2021-12-04,4,1686.42,0.0,4.9,15.79,48,yes
+372,36,Female,Mumbai,,Silver,2019-07-04,5,3045.98,4.6,15.4,2.92,80,Yes
+373,38,Male,Mumbai,48000,Silver,2019-09-14,3,1811.74,3.8,5.4,17.27,45,No
+374,22,Male,Pune,41000,Silver,08-Jan-2023,4,737.63,3.5,8.4,7.08,5,Yes
+375,28,Male,Mumbai,39000,Silver,2023-02-16,9,1087.21,5.0,11.6,14.49,6,Yes
+376,31,Female,Bengaluru,"39,000",Bronze,2020-04-05,3,1219.74,0.0,5.0,6.14,68,
+377,31,Male,Delhi,48000,Bronze,2021-01-23,2,321.09,3.5,21.3,5.83,36,No
+378,47,Female,Mumbai,,Gold,2019-04-07,4,1877.25,4.3,9.2,12.38,20,Yes
+379,28,,Delhi,,Bronze,31/05/2022,3,,3.3,7.7,4.21,24,No
+380,47,Female,Delhi,70000,Gold,2025-03-05,6,1927.88,4.0,8.0,"8,01",10,Yes
+381,44,Female,Mumbai,48000,Silver,2022-12-30,3,1308.67,3.5,7.6,13.08,25,Yes
+382,,Female,Delhi,75000,Gold,15/09/2023,17,1445.49,4.4,4.8,4.28,5,Yes
+383,33,female,Pune,21000,Bronze,2024-05-01,2,1111.78,3.9,25.3,2.32,12,No
+384,30,Female,Delhi,42000,Bronze,12-Apr-2020,2,1785.19,4.1,0.0,19.83,8,Yes
+385,39,Female,Delhi,,Bronze,21-Dec-2019,4,1990.48,3.5,0.0,0.59,2,No
+386,27,Male,Bengaluru,47000,Bronze,2024-11-11,0,1942.04,3.6,0.0,5.74,5,No
+387,35,Female,Mumbai,34000,Silver,2020-07-31,2,1728.48,2.9,0.0,11.14,56,NO
+388,30,Female,Delhi,21000,Silver,2024-10-25,4,398.73,2.9,11.8,18.30,37,No
+389,45,Male,Lucknow,37000,Bronze,13-Dec-2023,1,246.48,4.0,3.1,1.83,15,no
+390,30,Female,Pune,24000,Bronze,2022-11-07,1,1645.45,3.7,4.8,25.55,46,No
+391,32,Female,Bengaluru,80000,Gold,17/09/2023,8,669.44,4.6,3.5,"0,87",1,Yes
+392,38,Male,Lucknow,34000,Gold,2019-05-04,8,1435.65,2.8,0.0,4.12,35,No
+393,45,Female,Lucknow,35000,Bronze,19-Sep-2022,7,716.27,3.7,1.6,"9,76",47,Yes
+394,50,Female,Pune,48000,Bronze,2025-02-08,1,595.18,2.7,0.0,7.18,24,No
+395,27,Male,Bengaluru,48000,Silver,16/06/2025,5,1032.71,4.1,8.7,6.56,22,Yes
+396,55,Male,delhi,88000,Gold,2022-11-09,5,1321.42,3.8,0.0,9.47,13,Yes
+397,28,M,Mumbai,56000,Silver,2021-04-25,1,1973.80,3.7,4.5,8.65,77,No
+398,22,Male,Pune,18000,Silver,11/02/2020,2,844.83,3.9,0.0,2.89,5,No
+399,48,Male,Delhi,67000,Silver,2021-10-10,2,1888.52,3.8,8.8,19.14,31,Yes
+400,21,Female,Mumbai,29000,Bronze,15/06/2020,4,771.67,4.1,13.2,4.73,30,Yes
+401,22,Female,Delhi,18000,Bronze,04/07/2020,4,1424.12,3.6,4.0,0.96,2,No
+402,32,Female,Mumbai,82000,Gold,2023-11-06,8,1159.01,3.3,0.0,3.39,3,Yes 
+403,26,Male,Bengaluru,51000,Bronze,09/02/2024,7,1524.41,3.1,25.5,10.97,17,Yes
+404,43,Female,Pune,56000,Gold,2019-03-05,3,1707.97,4.3,0.0,0.90,13,Yes 
+405,33,Male,,39000,Bronze,2024-10-12,3,1209.40,3.5,3.1,6.86,37,No
+406,54,Female,Bengaluru,80000,Gold,2019-10-29,4,1758.07,4.2,5.7,10.91,86,Yes
+407,36,Male, Mumbai ,"37,000",Silver,31/10/2020,9,2201.53,3.6,2.6,8.95,15,No
+408,53,Female,Pune,43000,Bronze,2020-08-02,3,1384.75,2.2,34.5,5.03,10,No
+409,200,Female,Bengaluru,45000,Silver ,18-Mar-2024,4,1663.76,4.2,0.0,7.91,22,Yes
+410,19,Male,Delhi,32000,Silver,2019-11-21,3,677.03,3.2,0.0,7.84,2,No
+411,25,Female,Pune,42000,Gold,2022-11-14,6,1651.06,5.0,1.0,9.52,2,Yes
+412,38,male,Bengaluru,34000,Bronze,,2,2408.20,3.6,0.0,4.28,4,No
+413,35,Female,Bangalore,50000,Silver,2020-10-08,3,964.09,3.1,7.1,6.22,16,No
+414,41,Male,Mumbai,"68,000",Bronze,08/08/2020,2,,4.2,29.9,,3,Yes
+415,,Female,Pune,23000,Bronze,2020-12-27,5,790.96,4.2,0.0,7.46,54,No
+416,47,,Delhi,61000,Gold,2023-09-16,5,2412.25,3.6,0.0,15.30,6,No
+417,34,,Lucknow,35000,Silver,23-Aug-2022,3,772.81,2.6,10.4,17.52,2,No
+418,36,FEMALE,PUNE,"66,000",Bronze,2025-01-22,1,3071.30,3.0,38.4,0.30,12,Yes
+419,43,Male,Mumbai,64000,Gold,14-Jan-2019,7,2770.11,4.0,0.0,12.42,21,Yes
+420,36,female,Delhi,27000,Bronze,01/09/2023,,519.36,4.5,0.0,15.20,5,No
+421,48,Male,Lucknow,47000,Silver,24/04/2022,7,1607.51,4.2,10.8,7.46,75,Yes
+422,39,Female,Bengaluru,66000,Silver,2021-03-09,2,2807.75,3.2,13.6,4.90,33,Yes
+423,26,Male,Bengaluru,44000,Bronze,2025-05-24,2,1915.02,3.3,8.4,2.73,27,No
+424,18,Female,Mumbai,21000,Bronze,2023-06-26,7,838.87,2.8,3.9,4.66,22,Yes
+425,39,Female,Lucknow,26000,GOLD,2019-05-21,6,1174.70,4.4,11.9,10.00,9,YES
+426,34,Female,Lucknow,20000,Bronze,2023-03-02,9,885.81,1.7,26.3,"7,18",31,Yes
+427,28,F,Bengaluru,47000,Bronze,2020-05-14,4,2114.61,2.5,0.0,7.06,,No
+428,57,Male,Mumbai,57000,Silver,24-Mar-2019,6,1503.49,5.0,0.0,3.79,34,Yes
+429,50,Female,,Rs 69000,Gold,2022-01-24,4,1049.18,3.4,7.5,6.82,1,Yes
+430,45,Female,,62000,Gold ,2020-09-18,3,2150.55,3.2,4.7,13.57,103,No
+431,34,Female,Delhi,53000,Bronze,10/07/2019,3,834.38,4.3,10.1,5.16,1,Yes
+432,24,M,Mumbai,53000,Gold,2020-10-15,8,639.04,0.0,0.0,15.08,24,Yes
+433,18,Female,Mumbai,27000,Bronze ,2019-10-29,5,1615.82,2.7,18.7,21.13,8,Yes 
+434,59,Male,Mumbai,65000,gold,2021-11-15,9,1519.77,3.8,0.0,8.66,8,Yes
+435,22,Female, Bengaluru ,34000,Gold,08/05/2022,11,494.49,5.0,7.5,1.68,19,Yes
+436,31,Male,mumbai,60000,Gold,17/08/2024,8,2455.36,3.9,0.0,2.86,3,Yes
+437,41,Female,Lucknow,43000,Bronze,14-Oct-2022,4,3263.66,3.9,20.1,1.21,5,Yes
+438,39,Female,Bengaluru,Rs 32000,Bronze,2024-05-01,3,1208.43,3.6,4.2,4.88,18,No
+439,40,Male,Delhi,60000,Bronze,2020-06-04,3,2092.04,3.3,2.8,13.13,30,Yes 
+440,34,Female,Mumbai,61000,Gold,26/04/2020,8,4677.78,4.3,0.0,4.01,10,Yes
+441,22,Female,Delhi,18000,Bronze,2020-10-01,2,372.02,4.6,0.0,1.48,82,No
+442,36, Male,Bengaluru,36000,Bronze,2021-02-08,3,1375.97,4.4,2.3,3.45,16,Yes
+443,31,Female,bengaluru,43000,Bronze ,2024-01-10,4,1505.44,4.1,1.9,16.37,6,No
+444,31,FEMALE,Mumbai,18000,Bronze,2025-03-23,2,954.21,4.5,5.3,5.53,95,No
+445,49,Male,PUNE,59000,Platinum,06-May-2025,2,2435.16,3.2,1.0,8.23,27,No
+446,39,Male,Mumbai,46000,Silver,19/06/2020,3,2765.78,4.0,2.9,12.81,102,No
+447,28,Female,Delhi,"55,000",Silver,27-Feb-2023,4,2103.77,4.0,29.8,1.46,10,Yes
+448,50,Male,Lucknow,50000,Silver,2025-05-01,8,690.73,4.0,24.8,6.22,3,Yes
+449,38,MALE,Mumbai,55000,Bronze,2025-01-31,4,2285.57,4.5,0.0,17.48,22,Yes
+450,32,Male,Bengaluru,64000,Gold,21-Apr-2025,4,1458.60,4.6,0.0,4.25,39,Yes
+451,26,Male, Mumbai ,46000,gold,16-Jun-2021,11,1273.59,3.4,12.3,5.28,5,Yes
+452,,Male,Delhi,Rs 18000,Bronze,06/08/2023,3,996.53,3.1,4.9,7.74,152,No
+453,,Female,Lucknow,18000,Bronze,2022-02-28,3,703.21,4.9,0.0,16.34,54,No
+454,43,Male,Mumbai,57000,Gold,2024-08-02,4,676.39,3.5,11.6,6.73,9,Yes
+455,49, Male,Mumbai,52000,Silver,2021-04-22,3,755.56,2.3,0.0,0.30,57,No
+456,29,Female,Mumbai,44000,Bronze,2022-12-05,5,1037.01,4.6,0.0,9.95,14,Yes
+457,36,Female,Bengaluru,31000,Gold,24/04/2023,4,744.97,3.8,9.7,5.00,163,No
+458,51,Male,Bengaluru,Rs 84000,Gold,2020-09-26,6,864.82,3.2,5.3,6.26,14,Yes
+459,50,Male,BENGALURU,58000,gold,10/03/2022,9,1283.80,4.7,3.5,3.05,67,Yes
+460,30,Female,Mumbai,37000,Silver,2019-06-29,2,1090.95,3.8,3.6,6.83,15,Yes
+461,52,Female,Pune,70000,Silver,2024-01-13,2,1609.67,5.0,9.9,3.63,4,Yes
+462,37,Male,BENGALURU,,Bronze,29/04/2024,3,1187.95,2.2,22.0,10.01,20,No
+463,28,Male,Bengaluru,18000,Bronze,2020-01-19,1,322.48,3.8,5.4,"6,63",224,No
+464,40,Female,Delhi,22000,Bronze,2020-03-26,,611.23,3.7,14.4,5.98,1,No
+465,38,Female,Bengaluru,91000,Platinum ,09/09/2020,9,2917.36,4.2,0.0,5.28,3,Yes
+466,18,Male,Bengaluru,"45,000",Silver ,2023-12-13,4,970.17,3.0,0.0,3.04,90,No
+467,35,Female,Pune,26000,Bronze,2022-09-13,0,681.30,4.9,0.0,7.50,13,No
+468,43,FEMALE,Pune,57000,Silver,2024-12-06,6,436.61,3.7,10.9,4.23,11,Yes
+469,37,Male,Bengaluru,,Bronze,2021-11-17,4,592.01,3.3,0.0,,31,Yes
+470,,Male,Delhi,89000,platinum,2020-07-21,7,2172.91,3.5,11.9,10.90,44,Yes
+471,40,Male,Lucknow,39000,SILVER,2021-12-26,2,1336.71,4.7,8.0,4.52,26,No
+472,33,Female,Mumbai,66000,Bronze,2020-02-02,2,653.62,4.9,11.4,0.63,25,Yes
+473,49,Female,Mumbai,"45,000",Silver,03-Jun-2021,9,2546.51,4.4,1.7,3.59,22,Yes
+474,26,Female, Mumbai ,27000,Bronze,2019-11-18,1,689.53,3.4,8.8,8.23,74,No
+475,55,Male,Delhi,72000,Platinum,30/09/2022,4,1955.28,3.3,11.3,9.93,5,Yes
+596,28,Male,Mumbai,43000,Bronze,01-Sep-2019,4,1569.36,2.7,17.8,8.39,56,No
+476,38,Male,mumbai,42000,Silver,06/01/2019,4,892.41,4.0,6.5,10.79,3,No
+477,35,Male,Bengaluru,42000,Bronze,2025-03-04,4,369.75,3.5,5.0,9.75,25,YES
+478,22,Male,Delhi,26000,bronze,04-Apr-2022,2,731.15,2.9,2.8,0.96,3,No
+479,38,Male,Lucknow,46000,Bronze,2024-08-16,6,2531.70,2.7,3.8,5.18,5,No
+480,32,M,Mumbai,39000,Bronze,,2,516.84,2.4,0.0,5.16,3,No
+481,49,M,Pune,"Rs. 56,000",Silver,2022-05-20,2,1131.91,4.3,0.0,24.42,37,No
+482,57,Male,Mumbai,67000,Platinum,2019-02-25,8,1866.54,5.0,0.0,6.40,7,Yes
+483,,Male,Pune,18000,Bronze,04-Jan-2023,1,1340.56,3.9,3.0,6.46,23,No
+484,,Male,Bengaluru,57000,Gold,2020-02-21,7,1024.21,4.9,5.4,3.43,14,Yes
+485,27,M,Lucknow,22000,Bronze,2022-01-02,4,1031.36,1.5,4.9,12.25,82,No
+486,38,Female,Delhi,,Bronze,10-Mar-2020,9,1478.86,4.2,24.2,1.49,5,Yes
+487,46,Female,Bengaluru,56000,Bronze,05/12/2020,2,715.24,4.9,26.6,2.07,3,Yes
+488,37,Female,Mumbai,46000,Bronze,02/10/2022,1,699.68,3.7,0.0,5.24,23,No
+489,150,Male,Lucknow,49000,Gold,2020-03-17,5,1155.88,2.6,6.8,3.14,15,yes
+490,30,Female,Lucknow,45000,Gold,2023-02-26,6,2457.13,4.3,18.5,6.75,2,Yes
+491,40,Female,Mumbai,60000,SILVER,21-Jul-2024,5,744.40,3.3,6.6,3.24,4,No
+492,,F, Pune ,"Rs. 18,000",Bronze,2022-08-29,3,710.45,3.4,0.0,4.59,71,No
+493,47,Male,Lucknow,Rs 46000,Silver,2020-07-09,4,755.67,3.4,4.1,3.97,28,Yes
+494,41,Female,Pune,30000,Bronze,,2,1107.73,0.0,9.9,4.97,41,No
+495,28,Male,Mumbai,50000,Silver,2019-02-02,4,947.43,0.0,28.3,9.01,25,Yes
+496,32,Female,Pune,46000,Silver,2023-10-05,3,1455.42,3.2,9.8,4.24,29,Yes
+497,38,Male,Mumbai,,Gold,2022-05-31,13,1518.46,5.0,28.5,11.78,18,Y
+498,0,Male,mumbai,55000,Silver,10-Apr-2020,5,971.57,2.7,7.3,4.32,18,No
+499,34,Female,pune,,Silver,20-Sep-2019,6,1563.81,4.0,0.0,11.29,10,Yes
+500,43,Female,Delhi,51000,Bronze,2019-11-16,7,3146.66,4.2,16.8,14.77,9,Yes
+501,54,M,bengaluru,84000,Platinum,12-Feb-2020,7,3580.78,4.9,0.0,9.53,22,Yes
+502,33,Female,Delhi,52000,Bronze,22-Jan-2022,1,634.89,4.1,0.0,3.15,87,No
+503,48,Female,Delhi,73000,Silver,2021-08-03,2,835.72,3.8,4.8,6.74,48,no
+504,43,M,Lucknow,47000,Silver,21-Sep-2022,2,1358.66,4.4,10.8,11.38,12,No
+505,40,Female,Mumbai,56000,Gold,16/02/2025,5,665.87,0.0,6.2,14.05,39,No
+506,39, Female,,39000,Bronze,11/04/2025,5,,3.5,11.4,2.61,6,No
+507,32,Male,Mumbai,35000,Bronze,2021-10-28,3,543.00,3.5,5.1,2.35,2,No
+508,39,Male,Lucknow,400000,Silver,2024-03-28,5,1188.70,3.8,8.8,8.09,27,Yes
+509,27,Female,Pune,39000,Bronze,07-Jan-2025,5,2745.37,3.1,0.0,1.43,11,No
+510,49,Male,Mumbai,74000,Platinum,2025-01-28,8,905.05,4.8,0.0,7.55,3,Y
+511,27,Male,Mumbai,,Silver,23-Feb-2024,2,1384.83,2.7,40.0,5.67,79,Yes
+512,46,Male,Mumbai,55000,Silver,2024-03-07,1,1834.29,0.0,0.0,14.68,3,No
+513,38,Male,Mumbai,47000,Bronze,2019-12-05,4,1122.19,4.3,27.1,21.92,67,No
+514,46,Male,Pune,58000,Silver,2025-03-17,2,2198.99,3.1,20.8,16.04,29,No
+515,38,Female,Pune,64000,Silver,2019-05-28,3,2008.17,4.2,7.2,10.83,14,Yes 
+516,33,F,,56000,Gold ,2025-05-25,4,1079.16,2.9,10.0,15.41,37,Yes
+517,39,FEMALE,Delhi,70000,Gold,13/07/2022,7,520.97,3.0,5.3,13.27,1,Yes
+518,28,Male,Delhi,43000,Bronze,02-Jun-2024,6,1179.96,3.6,10.2,17.94,23,No
+519,42,Male,DELHI,58000,Silver,2024-08-15,4,1763.09,2.9,12.5,7.56,32,
+520,29,M,Delhi,26000,Bronze,2025-06-12,2,530.62,3.9,0.0,8.53,79,No
+521,28, Female,delhi,27000,Bronze,2025-01-14,0,349.24,3.6,0.0,0.52,70,no
+522,35,Male,Delhi,49000,Silver,2021-10-23,3,1178.59,4.4,1.4,17.72,17,No
+523,18,Male,Pune,18000,Silver,03/12/2023,2,816.20,3.7,0.0,11.53,13,No
+524,37,Female,Lucknow,33000,Bronze,2020-12-14,2,2752.16,4.4,0.0,2.85,5,No
+525,31,Male,Lucknow,29000,Bronze,2022-07-10,,578.28,2.7,8.0,5.89,44,no
+526,24,Male,,18000,Bronze,12-Aug-2021,2,960.51,4.0,1.9,5.84,176,No
+527,34,Male,Bengaluru,44000,Silver,2023-11-20,2,1085.88,3.7,16.3,2.42,16,N
+528,44,Male,Lucknow,53000,Bronze,18/04/2021,0,684.33,3.9,2.3,11.79,4,No
+529,60,Male,Mumbai,73000,Gold,02/08/2019,1,1101.04,4.5,17.9,0.77,58,No
+530,56,male,bengaluru,71000,Platinum,2025-01-22,2,534.35,4.8,12.6,5.30,3,YES
+531,19,Female,Mumbai,18000,Bronze,2023-01-05,1,1369.95,3.8,1.8,18.72,132,No
+532,50,,Bengaluru,72000,Platinum,09/03/2024,3,2147.85,2.5,10.2,2.80,18,Yes
+533,34,Male,Delhi,42000,Gold,2019-04-09,7,1710.31,4.3,0.0,7.96,33,No
+534,57,Female,Mumbai,60000,Gold,2021-01-07,4,2933.89,3.8,9.8,7.86,15,Yes
+535,45,Female,Pune,49000,Silver,09-Mar-2020,4,1047.79,3.1,0.0,18.44,2,No
+536,,Female,Delhi,66000,Gold,,8,,4.2,0.0,4.16,6,Yes
+537,37,Male, Bengaluru ,31000,Silver,06/05/2025,5,2526.96,4.8,0.0,11.88,18,No
+538,40,Female,Lucknow,41000,Bronze,18/02/2020,0,2503.84,3.1,0.0,0.89,162,No
+539,42,Male,Mumbai,40000,Gold,02/12/2023,9,671.72,2.8,2.4,2.16,17,Yes
+540,51, Male,Mumbai,56000,Silver,12/04/2019,5,1531.34,3.7,4.4,33.32,4,No
+541,44,Female,Lucknow,53000,Silver,2025-06-17,,1432.47,4.9,7.4,3.04,11,Yes
+542,61,female,Mumbai,95000,Platinum,2023-04-27,,1714.91,3.3,3.5,9.40,97,Yes
+543,25,Male,Bengaluru,39000,Bronze,2020-06-24,0,2068.10,4.2,6.7,16.12,37,No
+544,7,Male,Pune,21000,Silver,2025-02-18,5,,3.7,23.4,2.72,37,No
+545,27,Male,Delhi,26000,Bronze,2021-04-04,1,706.07,3.0,20.6,7.46,69,No
+546,37,Male,Delhi,"Rs. 57,000",silver,16/10/2022,5,969.83,0.0,14.9,7.46,30,Yes
+547,48,Female,Delhi,,Gold,,4,872.03,2.1,2.2,22.20,3,Yes
+548,39,Male,Bengaluru,52000,Silver,2023-07-02,3,1955.45,3.1,12.9,30.39,48,No
+611,39,M,Delhi,33000,Silver,2020-01-14,7,2597.04,2.9,11.2,4.35,18,No
+549,28,Female,Lucknow,18000,Bronze,2020-08-29,1,349.81,3.6,4.9,2.86,62,No
+550,31,Male,Mumbai,30000,Silver,2025-01-26,1,294.84,1.3,12.1,"8,09",90,No
+551,30,Male,Lucknow,18000,Bronze,2019-02-06,1,525.17,2.9,12.7,12.88,30,No
+552,36,Male,,20000,Bronze,03/04/2021,3,412.49,4.0,0.0,2.71,82,No
+553,26,Female,Pune,46000,Silver,,6,1208.63,3.5,31.0,,42,Yes
+554,52,Male,,63000,Bronze,03-Oct-2022,3,645.45,4.2,0.0,,30,Yes
+555,49,M,,58000,Bronze,2022-07-11,3,981.02,0.0,0.0,21.17,60,No
+556,30,Female,Delhi,21000,Bronze,2023-05-24,,1317.95,4.2,8.8,"5,31",46,No
+557,48,Male,Pune,49000,Bronze,2020-12-16,8,967.74,3.6,12.4,6.27,18,Yes
+558,50,Male,Bengaluru,73000,Gold,06-Mar-2020,5,2188.26,2.4,6.3,19.08,31,Yes
+559,51,Male,Mumbai,64000,Silver,2024-07-01,4,1091.31,5.0,8.2,4.13,21,Yes
+560,18,Female,Mumbai,23000,Bronze,2020-02-12,3,1321.05,3.9,9.7,3.71,27,No
+561,58, Female,Bengaluru,64000,Gold,2020-07-04,3,1126.83,3.6,0.0,2.07,35,Yes
+562,36,male,Lucknow,"Rs. 41,000",Bronze,2023-05-30,3,673.39,2.1,10.9,4.34,22,No 
+563,36,Female,,,Silver,2022-09-26,4,807.21,0.0,15.7,1.90,6,Yes
+564,44,Male,Bengaluru,51000,Bronze,16/04/2020,2,,3.8,7.1,"8,28",153,No
+565,45,Male,Bengaluru,69000,Platinum,17/09/2021,10,2406.02,4.0,7.8,16.49,11,Yes
+566,46,Female,Pune,70000,Silver,17/12/2023,3,1525.16,4.2,0.0,1.76,36,Yes
+567,26,Female,Pune,30000,Bronze,2024-03-10,4,447.52,3.9,0.0,3.59,51,Yes
+568,49,Male,Bengaluru,48000,Silver,13/05/2024,4,852.71,2.7,22.0,10.28,9,N
+569,28,Male,Pune,39000,bronze,04-Aug-2020,6,268.50,3.1,25.3,14.33,35,Yes
+570,30,Female,Delhi,54000,Bronze,2021-11-17,5,948.97,4.2,4.4,11.55,9,Yes
+571,44,Female,Delhi,66000,Silver,19-Mar-2025,5,1107.30,3.4,0.0,3.68,5,Yes
+572,27,Male,Delhi,22000,Bronze,23/12/2024,3,642.19,3.7,7.7,13.59,33,No
+448,50,Male,Lucknow,50000,Silver,2025-05-01,8,690.73,4.0,24.8,6.22,3,Yes
+143,120,Male,Mumbai,18000,Bronze,2024-04-19,4,1283.79,0.0,9.9,7.98,1,No
+573,29,Female,Lucknow,53000,Gold,23/07/2024,5,1913.13,3.6,16.5,1.40,30,Yes
+574,40,Female,mumbai,57000,bronze,10-Mar-2021,4,1715.16,3.7,6.5,,23,No 
+575,55,Female,Bengaluru,107000,Platinum,05-Sep-2023,8,1824.69,4.1,6.4,7.17,,Yes
+576,29,Female,,45000,Silver,2025-02-28,5,1037.29,0.0,5.6,0.89,37,Yes
+577,19,Female, Delhi ,37000,Bronze,2025-02-27,4,771.75,4.7,23.3,2.63,1,Yes
+578,35,Male,Lucknow,28000,Bronze,2025-06-02,4,912.89,4.2,0.0,8.13,10,No
+579,27,Male,PUNE,18000,Bronze,08/04/2020,0,419.63,4.0,0.0,6.96,108,No
+580,50,Male,Delhi,82000,Platinum ,2019-11-06,8,1199.54,4.6,0.0,8.17,7,Yes
+581,45,Male,Bengaluru,58000,Platinum,07/11/2020,7,1819.62,4.0,10.8,8.53,30,Yes
+323,31,Male,Mumbai,41000,Bronze,16/02/2019,5,995.38,2.7,0.0,0.97,48,N
+582,,Female,Mumbai,560000,Gold,2021-05-15,7,1461.18,3.8,3.1,3.69,4,Yes
+583,30,Male,Mumbai,66000,Bronze,2023-10-21,0,2504.94,4.0,18.1,1.58,26,Yes
+584,37,Male, Mumbai ,31000,Bronze,30/09/2024,2,1172.51,3.4,12.6,0.93,1,No
+585,47,Female,Lucknow,44000,Silver,28-Nov-2019,3,1352.88,3.3,10.3,11.04,43,NO
+586,50, Female,Bengaluru,83000,Platinum,16/03/2023,6,928.05,4.1,9.8,10.83,11,Yes
+587,31,Male,Bengaluru,70000,Silver,2024-03-25,5,527.73,2.5,16.6,2.83,13,YES
+588,37,Male,Mumbai,55000,Silver,03-Feb-2021,7,1622.67,4.1,9.5,6.37,4,Yes
+589,21,Female,Pune,21000,Bronze ,2019-10-27,3,401.54,2.3,0.0,7.10,68,No
+590,32,Female,Bengaluru,43000,Bronze,09/09/2022,2,1685.19,4.1,18.7,25.48,39,No
+591,42,Female,Mumbai,66000,Gold,2021-08-11,6,859.52,3.5,22.8,5.62,15,Yes
+592,41,Female,Delhi,"66,000",Silver,01-Oct-2021,6,530.82,4.4,7.3,3.23,9,
+593,36,Female,Lucknow,49000,Silver,2022-10-23,7,2420.60,2.7,24.4,7.02,16,Yes
+594,34,Female,Pune,,Bronze,2024-04-02,,1400.23,3.5,0.0,8.61,45,No
+595,20,FEMALE,Lucknow,18000,Bronze,2022-07-25,4,1652.38,3.7,5.5,5.20,34,No
+596,28,Male,Mumbai,43000,Bronze,01-Sep-2019,4,1569.36,2.7,17.8,8.39,56,No
+597,25,,Lucknow,33000,Silver,2025-06-01,4,3316.49,2.6,9.2,3.57,32,Yes
+598,42,Female,Lucknow,68000,Silver ,13/12/2022,5,735.31,5.0,0.0,3.46,40,Yes
+599,26,Male,Mumbai,"41,000",Silver,2021-08-31,3,985.01,2.5,2.5,13.43,71,No
+600,35,Male,,43000,Silver,28/04/2021,3,,3.7,19.1,29.36,1,Yes
+601,52,Male,Mumbai,105000,Gold,2021-09-18,3,3001.63,4.4,26.8,26.37,46,Yes
+602,40,Female,Bengaluru,58000,silver,2023-07-02,7,1223.72,2.5,20.5,5.74,43,Yes
+603,43,Female,Delhi,Rs 81000,Platinum,13/03/2025,7,2240.77,3.8,2.9,5.15,98,Yes
+604,59,Female,Bengaluru,63000,Silver,29/05/2021,6,1682.89,3.7,0.0,5.32,3,Yes
+605,43,Female,,78000,Gold,01/06/2021,2,2051.76,4.8,3.8,14.94,24,Yes
+606,32,Female,,65000,Silver,26/04/2025,5,1981.14,4.9,3.6,8.67,18,Yes
+607,47,Male,Mumbai,97000,PLATINUM,02/11/2020,6,1630.50,5.0,7.8,31.86,13,Yes
+608,31,F,Bengaluru,53000,Silver,2021-07-19,6,774.84,4.8,11.4,6.62,8,Yes
+609,31,Male,Pune,18000,Bronze,26/01/2020,6,433.94,4.4,5.2,12.15,52,No
+610,29,Female,Mumbai,39000,Bronze,15-Sep-2024,3,2111.07,0.0,0.0,2.95,63,No
+611,39,M,Delhi,33000,Silver,2020-01-14,7,2597.04,2.9,11.2,4.35,18,No
+612,32,Female,Mumbai,49000,Silver,2023-10-22,2,4141.56,4.5,0.0,3.79,32,No
+613,69,FEMALE,Delhi,61000,Gold,2023-05-27,3,1518.14,4.0,0.0,14.30,44,No
+614,34,Female,Mumbai,"Rs. 51,000",Silver ,15/01/2022,4,1428.97,3.0,11.4,4.63,6,No
+615,28,M,delhi,66000,Silver,2024-10-31,4,1791.86,2.9,24.2,12.68,13,Yes
+616,30,Male,Bengaluru,40000,Silver,2022-08-18,7,1785.62,3.5,0.0,7.24,9,Yes
+617,29,Male,Delhi,56000,Silver,18-Aug-2024,6,1116.68,3.9,4.2,1.48,29,Yes
+618,35,Male,Pune,32000,Bronze,2024-03-01,4,1813.70,3.1,0.0,18.22,1,N
+619,45,Female,bengaluru,59000,Silver,31-May-2020,5,963.48,3.0,16.8,1.25,14,Yes
+620,70,F,Mumbai,75000,Platinum,2022-04-09,4,394.83,4.0,18.9,10.00,1,Yes
+621,24,Female,Delhi,42000,Bronze,26/05/2024,3,2493.74,4.8,0.0,2.77,47,No
+622,20,Male,Pune,"Rs. 49,000",SILVER,2020-08-15,5,1126.48,2.7,17.7,3.17,39,Y
+623,50,Female,Lucknow,65000,Silver,2022-02-18,5,1729.49,4.1,0.0,15.48,12,no
+624,38,Female,Mumbai,33000,Bronze,2024-07-16,3,980.61,3.9,0.0,7.78,1,No
+398,22,Male,Pune,18000,Silver,11/02/2020,2,844.83,3.9,0.0,2.89,5,No
+625,,M,Bengaluru,64000,Gold,14/02/2024,9,904.12,5.0,12.3,8.99,1,Yes
+626,28,Male,Pune,28000,Bronze,2024-01-29,2,722.48,2.2,40.0,1.98,4,No
+627,50,Male,Mumbai,59000,Gold,25/02/2022,4,1453.28,0.0,4.5,5.30,21,Yes
+628,36,Female,Delhi,36000,Silver,2020-09-11,1,1713.34,3.7,16.6,3.30,27,No
+190,45,M,Mumbai,49000,Bronze,17/04/2021,7,1424.22,2.4,0.0,31.42,4,No
+629,29,Male,Pune,19000,Bronze,27-Aug-2020,4,408.79,3.1,5.6,1.34,192,No
+630,40,Female,Pune,40000,Bronze,,2,501.57,3.6,12.7,3.52,40,Yes
+631,50,Female,Delhi,66000,gold,11/01/2023,5,1729.07,3.3,7.9,,86,Yes
+632,32,Female,Bengaluru,45000,Bronze,25/04/2024,3,1549.01,4.0,0.0,6.18,63,No
+633,27,Female,New Delhi,,Bronze,2019-05-31,5,760.85,3.4,16.4,5.54,70,No
+634,45,Female,Lucknow,21000,Bronze,2021-09-11,0,,3.8,14.2,0.82,65,No
+635,35,Female,Delhi,32000,Bronze,2022-12-29,3,1438.01,0.0,0.0,2.62,12,No
+636,44,Female,Bengaluru,60000,Platinum,2019-05-30,9,771.84,5.0,0.0,6.63,5,Yes
+637,32,Female,pune,58000,Silver,2022-01-28,2,1091.24,3.1,5.8,4.21,36,No
+638,21, Female,Mumbai,34000,Silver,2019-04-04,7,1156.97,4.1,0.0,1.99,28,Yes
+639,31,Male,Delhi,67000,Silver,02-Apr-2021,3,1221.21,2.5,0.0,1.27,69,Yes
+640,24,Female,Delhi,,Bronze,2022-07-06,4,393.03,2.5,0.0,2.18,33,No
+641,42,Male,lucknow,45000,Bronze,30/03/2024,2,2653.58,3.7,5.9,8.10,30,No
+642,40,F,lucknow,36000,Gold,2024-11-22,7,1651.30,3.4,0.0,5.60,4,Yes
+643,18,Male,Bangalore,,Silver,2024-07-19,6,1166.67,1.5,8.7,11.10,2,No
+644,41,Female,Bengaluru,62000,Gold,2023-11-08,8,434.06,4.0,16.8,8.92,25,Yes
+645,42,Male,Bengaluru,64000,Silver,2020-03-12,3,2326.76,5.0,6.6,6.69,9,Yes
+646,34,Male,Mumbai,20000,Bronze,2021-01-16,0,538.13,3.8,4.6,2.28,8,No
+647,20,female,Lucknow,28000,Bronze,2022-02-08,3,974.25,3.1,2.8,4.02,5,No
+648,24,Female,Lucknow,18000,Silver,13/04/2023,5,560.68,3.4,8.0,8.44,14,No
+649,32,F,Delhi,32000,Bronze,30-Dec-2021,1,1206.13,3.3,6.5,3.40,18,yes
+650,59,Male,New Delhi,90000,Platinum,2024-07-09,5,4515.08,4.5,33.9,6.72,47,Yes
+651,42,Female,Mumbai,56000,Bronze,2020-08-05,4,964.84,3.3,13.0,"8,23",64,No
+652,30,Male,New Delhi,51000,Bronze,2019-02-22,1,2264.22,3.3,8.7,1.76,45,No
+653,,,New Delhi,18000,Bronze,2020-04-06,1,1303.87,5.0,0.0,8.31,,No
+654,38,Male,Pune,53000,Gold,30/08/2023,9,1197.73,5.0,14.8,2.41,8,Yes
+655,44,Male,Delhi,,Bronze,07/09/2020,3,1889.47,3.4,26.2,9.11,10,Yes
+656,28, Female, Lucknow ,37000,Gold,19/11/2024,5,2294.12,3.9,14.8,"15,51",8,Yes
+657,40,Female,Delhi,53000,Silver,22-Sep-2021,3,2607.44,3.9,25.4,1.40,56,Yes
+658,43,Male,Pune,55000,Gold,2023-11-15,7,1130.64,2.1,6.3,2.64,28,Yes
+659,39,Male,Mumbai,51000,Silver,,9,1366.49,3.9,2.9,3.49,27,Yes
+660,36,Female,Bengaluru,40000,Bronze,2024-01-31,2,757.66,3.9,1.9,3.69,18,Yes
+661,51,Male,Mumbai,65000,Gold,2021-03-05,6,2238.56,3.7,9.4,7.99,25,Yes
+662,42,M,Mumbai,Rs 43000,Bronze,2020-12-19,0,784.03,3.3,3.2,3.52,149,No
+663,24,Female,Mumbai,25000,Bronze,10-Dec-2022,2,458.74,3.5,0.0,10.74,13,No
+664,49,Female,Pune,60000,Bronze,18/12/2024,3,1909.52,2.7,0.0,8.82,17,No
+665,38,Male,Lucknow,36000,Bronze,2021-06-11,7,1877.86,2.7,9.2,8.90,3,No
+666,40,F,Delhi,71000,Platinum,15/01/2021,4,1958.15,3.9,13.7,4.46,,Yes
+667,54,?,Bengaluru,63000,Gold,09/01/2021,1,879.40,5.0,0.0,8.28,71,Yes
+668,19, Female,Mumbai,43000,Bronze,19/03/2021,3,981.44,3.6,6.3,4.45,45,No
+669,45,Female,Pune,53000,Silver,2020-06-14,9,1735.62,2.9,21.1,8.26,,Yes
+670,18,Male,Lucknow,21000,Bronze,10/09/2022,4,1368.91,3.9,0.0,1.95,9,No
+671,51,Male,Delhi,57000,Silver,2024-12-08,4,179.89,3.0,34.9,5.86,1,No
+672,41,Male,Mumbai,"Rs. 72,000",Gold,18/10/2020,6,2163.76,3.3,10.1,,14,Yes
+673,54,Male,Bengaluru,61000,Silver,2022-12-07,,1893.74,3.0,8.2,"11,65",5,Yes
+674,34,Male,Mumbai,61000,Gold,2024-01-26,5,654.37,3.5,8.3,9.78,208,NO
+675,27,Female,Lucknow,"47,000",Silver,03/03/2021,5,,2.4,37.2,4.23,16,Yes
+676,40,Female,Lucknow,45000,Silver,01-Apr-2021,6,1287.76,3.2,11.6,2.66,3,Yes
+677,20,,Pune,29000,Bronze,2022-06-21,1,1306.79,4.7,0.0,1.86,30,No
+678,21,Female,pune,18000,Bronze,02/04/2024,,539.80,5.0,8.5,9.90,13,No
+679,48,Female,Bengaluru,"76,000",PLATINUM,2024-06-09,4,3083.40,4.2,6.9,0.60,24,Yes
+680,44,Male,Lucknow,46000,Gold,2019-09-27,5,858.16,2.6,8.7,13.78,41,Yes
+681,46,Female,Bengaluru,59000,Bronze,22-Feb-2024,2,769.96,3.6,0.0,1.88,20,No
+682,18,Male,Mumbai,46000,Silver,16/03/2025,8,1248.08,3.9,5.5,16.76,8,Yes
+683,18,FEMALE,Pune,18000,Bronze,13/04/2020,3,1167.55,4.3,0.0,3.43,4,Yes
+684,45,Male,Delhi,46000,Bronze,03/12/2020,3,777.32,3.7,39.1,9.22,71,Yes
+685,66,Male,Mumbai,,Gold,2023-02-03,9,1493.22,4.8,15.1,2.42,22,Yes 
+686,55,Male, Mumbai ,83000,Platinum,13-Mar-2022,5,1417.01,4.5,12.2,5.34,114,Yes
+687,34,Male,Pune,,Bronze,2024-01-09,3,1100.84,2.9,25.6,13.48,60,No
+688,43,Female,Bengaluru,55000,Silver,08/05/2021,4,634.21,3.2,5.0,4.84,49,No
+689,34,Female,DELHI,53000,Silver,2020-07-17,2,986.74,3.7,0.0,1.94,1,No
+690,35,F,Pune,36000,Bronze,2023-10-25,3,277.68,2.3,9.5,11.52,8,No
+691,18,Male,Mumbai,45000,Silver,28/07/2019,9,1390.30,3.7,6.5,1.85,14,Yes
+692,36,Female,Lucknow,45000,Bronze,2019-08-23,3,1122.40,4.8,0.0,3.90,23,No
+693,,Female,Delhi,52000,Silver,22/04/2021,3,993.34,3.3,0.0,10.90,1,No
+694,25,Female,Delhi,34000,Silver,2022-10-25,4,651.56,3.6,0.0,3.35,1,YES
+695,3,Female,Delhi,25000,Bronze,23/11/2022,1,580.01,4.6,0.0,3.00,133,No
+696,41,?,Pune,51000,Platinum,2021-07-12,11,894.53,3.7,4.4,1.77,7,YES
+697,41,Female,Mumbai,60000,Gold,2020-09-09,10,,4.0,15.0,17.03,,Yes
+698,43,Male,Bombay,44000,BRONZE,2020-11-01,3,2186.75,2.9,21.2,8.61,8,No
+699,37,Male,Pune,48000,Bronze,2021-11-09,3,333.53,4.2,0.0,8.62,11,Yes
+700,49,Female,Delhi,73000,Silver,2019-02-03,7,2081.36,3.9,0.0,3.40,24,Yes
+701,45,Female,Mumbai,"75,000",Platinum,26/04/2025,7,1298.41,4.7,0.0,14.41,7,Yes
+702,32,Female,,45000,Silver,20/05/2024,5,873.62,4.2,8.6,1.66,15,Yes
+703,31,Female,Lucknow,29000,Bronze,2022-06-28,1,722.81,4.5,14.6,"4,79",40,No
+704,28,Male,PUNE,46000,Bronze,2025-02-01,3,622.60,3.9,6.9,1.10,11,No
+705,18,, Bengaluru ,"21,000",Bronze,02/12/2023,1,1524.10,3.4,0.0,7.87,82,No
+706,35,Female,Delhi,32000,silver,2020-06-17,4,1240.48,3.6,3.1,10.18,4,Yes 
+707,49,Male,Bengaluru,45000,Bronze,2025-06-16,3,469.45,3.9,0.0,6.82,95,No
+85,48,Male,Pune,53000,Gold,2024-10-09,12,2211.33,3.3,1.7,7.56,39,yes
+708,23,female,Delhi,46000,Bronze,2019-04-05,3,1444.40,4.2,0.0,4.29,14,No
+709,43,Female,Bengaluru,57000,Platinum,2023-04-28,6,1374.12,0.0,27.1,2.07,1,Yes
+710,36,Female,Mumbai,45000,Platinum,21-Jan-2019,7,1285.01,4.7,0.0,9.34,44,Yes
+711,38,Male,Delhi,"Rs. 56,000",Gold,2022-11-05,5,597.37,3.9,0.0,8.88,57,Yes
+712,46,Female,Pune,35000,silver,03/11/2020,4,496.63,0.0,3.7,0.61,21,No
+713,29,female,Mumbai,44000,Bronze,2025-01-16,4,1060.31,3.8,7.9,2.68,92,No
+714,,Male,Delhi,60000,Bronze,2022-10-26,4,762.78,4.3,10.1,5.32,8,Yes
+715,50,Female,Delhi,57000,Bronze,2022-07-06,3,912.44,0.0,0.0,11.80,48,No
+716,52,Male,Mumbai,64000,Gold,2021-07-28,5,1219.92,3.5,6.0,15.54,7,Yes
+717,31,Male,Mumbai,53000,Bronze ,2023-11-01,3,1357.35,4.7,0.0,9.47,119,No
+718,35,Female,delhi,56000,Silver,2021-10-15,1,1599.21,3.9,0.0,2.21,50,No
+719,53,Female,Lucknow,94000,Gold,2021-06-25,9,534.69,4.1,8.2,7.31,18,Yes
+720,42,Female,Mumbai,41000,Bronze,12-Mar-2025,5,1234.87,4.2,3.0,16.72,27,No
+721,54, Male,Delhi,"79,000",Gold,2022-07-28,9,1332.84,5.0,0.0,4.58,13,Yes
+722,63,Female,Delhi,67000,Platinum,30/01/2021,6,1825.19,3.2,19.5,4.18,42,Yes
+723,38,?,Bengaluru,56000,Gold,13/01/2025,4,1239.02,3.5,0.0,5.41,7,Yes
+724,48,Male,Pune,"Rs. 40,000",Bronze,14/12/2020,6,1396.75,3.3,1.4,2.09,4,No
+725,24, Female,Pune,50000,Gold,07/11/2019,4,381.99,4.3,0.0,8.03,19,no
+726,44,Female,Delhi,65000,Silver,2025-06-28,5,1343.32,3.4,9.9,8.05,38,No
+727,53,Male,Delhi,52000,Gold,16-Aug-2023,6,1077.83,4.6,0.0,0.54,33,Yes
+728,45,Female,Lucknow,27000,bronze,24/07/2023,4,3092.37,3.0,1.0,2.24,64,No
+141,40,Male,lucknow,50000,Gold,03/05/2024,6,602.51,3.4,2.5,4.14,48,No
+729,31,Female,Pune,29000,Bronze,08-Aug-2023,3,1643.00,3.2,35.5,3.73,4,Yes
+730,30,Female,Pune,18000,Bronze,2023-06-14,6,1086.42,3.3,0.0,5.16,39,No
+731,47,,Mumbai,58000,Gold,2020-09-09,5,1090.13,5.0,10.0,6.45,46,Yes
+732,53,Female,Mumbai,64000,Gold,01/09/2021,7,1105.86,3.4,0.0,1.81,8,Yes
+733,34,Female,Mumbai,44000,Bronze,10-Jul-2024,1,646.46,4.0,0.0,15.20,3,No
+734,64,Female,Delhi,75000,Platinum,2019-11-03,9,1174.60,3.8,3.3,"8,37",25,Y
+735,35,Male,Mumbai,50000,Silver,2021-09-14,3,1742.44,3.6,11.1,4.45,40,No
+736,42,Male,Lucknow,48000,Silver,12-Feb-2022,1,775.51,3.7,5.4,11.79,97,N
+737,43,Male,Delhi,60000,Gold,04/04/2024,6,1000.51,5.0,0.0,2.99,15,Yes
+738,18,Female,Mumbai,37000,Bronze,2024-04-30,3,1264.72,4.5,4.5,"16,86",17,No
+739,28,Male,Pune,25000,Bronze,13/03/2025,6,564.05,2.9,0.0,,47,No
+740,31,Male,Delhi,42000,Bronze,02/02/2024,2,487.93,3.5,13.8,9.54,18,No
+741,35,Female,,18000,Bronze,13-Jul-2022,0,688.06,3.1,10.0,6.49,21,No
+742,36,Female,Mumbai,51000,Silver,2023-12-09,1,1259.93,3.1,4.2,7.47,37,No
+743,23,MALE,Pune,,Bronze,2021-12-27,5,556.24,3.7,4.3,6.38,17,No
+744,36,female,LUCKNOW,21000,Bronze ,09-Nov-2024,3,382.33,4.4,0.0,4.95,1,No
+745,39,Female,Bengaluru,52000,Bronze,2023-06-03,3,718.75,4.4,2.6,5.05,29,No
+746,39, Female,Mumbai,52000,Bronze,21/12/2023,2,,3.6,1.6,8.45,19,No
+747,45,Female,Pune,69000,Gold,08-Mar-2021,5,1153.06,5.0,10.8,8.73,7,Yes
+748,44,Male, Delhi ,54000,Silver,2021-04-30,4,1186.99,4.9,7.0,6.98,2,Yes
+749,52,Male,Mumbai,69000,Gold,03/07/2021,9,1169.94,4.2,0.0,14.63,7,Yes
+750,28,Female,Delhi,67000,Gold,24/06/2022,6,2104.67,2.4,12.1,4.81,13,Yes
+751,48,Male, Pune ,57000,Gold,2022-12-24,5,2005.09,2.9,0.0,7.77,63,Yes
+752,,Female,Bengaluru,89000,Platinum,2024-06-25,4,1510.87,5.0,40.0,"11,22",24,Yes
+753,28,Female,Bengaluru,54000,Bronze,09/10/2023,5,1611.65,3.7,0.0,1.13,29,Yes
+754,50,Male,Mumbai,66000,Bronze,2019-09-03,3,2145.18,0.0,8.0,6.55,5,Yes
+755,31,Female,Pune,37000,Gold,19/05/2020,2,1434.60,4.3,1.3,3.32,10,Yes
+756,53,M,Delhi,67000,Gold,06/09/2022,7,731.86,5.0,15.5,6.79,4,Yes
+757,19,Female,Mumbai,30000,Bronze,2023-08-25,2,1083.92,3.8,6.9,13.88,38,No
+758,31,Male,Delhi,"40,000",Silver,25/05/2024,4,901.65,3.9,0.0,12.56,16,Yes
+759,46,MALE,Bengaluru,,Gold,2023-08-06,3,2037.29,5.0,5.0,1.86,70,Yes
+760,33,?,PUNE,32000,Silver,26/03/2021,1,703.10,2.3,0.0,1.94,153,No
+761,68,Male,Lucknow,67000,Platinum,23/10/2022,2,566.60,2.5,19.9,13.40,47,No
+762,18,Male,Mumbai,Rs 43000,bronze,2019-02-08,10,774.78,4.1,3.9,5.21,22,YES
+763,27,Female,Bengaluru,39000,Silver,2020-08-14,6,606.98,3.8,14.9,6.76,46,No
+764,35,Female,PUNE,50000,Bronze,2022-01-31,5,1363.94,3.5,5.4,1.92,118,Yes
+765,47,Male,Delhi,54000,Silver,2025-01-16,3,1631.75,5.0,9.3,18.21,24,No
+766,25,Female,PUNE,18000,Bronze,20/01/2019,4,1180.02,2.9,0.0,3.70,21,Yes
+767,49,Male,Mumbai,69000,Gold ,2019-11-05,12,2326.79,3.6,6.9,,9,Yes
+768,23, Female,Pune,18000,Bronze,,1,780.61,0.0,10.2,5.77,19,No
+769,55,Female,Bengaluru,63000,Gold,15-Apr-2025,8,2071.72,4.2,14.4,8.22,9,Yes
+770,38,MALE,Pune,59000,Gold,2019-01-27,8,1033.29,4.1,0.0,5.01,15,YES
+771,41,Male,Mumbai,42000,Silver ,03/03/2020,3,1995.13,3.0,0.0,10.48,49,No
+772,45,M,Pune,43000,Silver,2019-11-07,7,1442.78,3.0,0.0,8.45,31,Yes
+773,49,MALE,Bengaluru,Rs 36000,Silver,2023-11-24,8,1074.20,4.2,22.9,4.80,23,Yes
+774,26,Male,Delhi,"28,000",Bronze,27/01/2022,2,887.95,3.9,0.0,11.10,163,no
+775,26,Male,Lucknow,29000,Silver,2022-08-11,5,1093.92,5.0,0.0,11.51,8,no
+776,60,Male,Mumbai,93000,platinum,18/06/2022,10,4164.21,4.0,2.5,4.67,3,Yes
+777,53,Male,DELHI,74000,Gold,2019-06-02,8,2062.78,4.5,0.0,9.47,49,Yes
+778,39,Male,Lucknow,46000,Bronze,2022-03-08,3,2820.50,3.0,0.0,1.94,101,No
+779,38,Female,Mumbai,51000,Bronze,2019-09-10,3,890.02,3.0,7.0,8.18,29,No
+780,37,Male,Lucknow,26000,Bronze,2019-02-15,1,990.83,3.2,10.3,3.68,66,No
+781,25,Female,Delhi,32000,Bronze,08-Jan-2025,2,1416.22,3.7,15.9,12.93,12,No
+782,47,Female,Lucknow,70000,Silver ,,4,1691.76,4.9,0.0,8.93,5,Yes
+783,41,Male,Mumbai,71000,Silver,2019-03-18,1,1214.82,3.3,7.1,2.97,91,No
+784,27,Female,Mumbai,28000,Bronze,2025-03-24,7,1247.54,3.3,0.0,2.69,40,No
+785,26,Female,Bengaluru,49000,Silver,16/05/2025,6,624.09,3.3,4.8,4.48,10,Yes
+786,35,Female,Mumbai,45000,Silver,25/01/2019,2,1405.90,3.5,8.6,1.05,6,YES
+787,49,Female,Lucknow,Rs 58000,gold,2020-05-31,3,1586.44,4.1,0.0,0.30,48,Yes
+788,34,Male,Mumbai,49000,Gold,06/05/2019,6,854.44,3.9,13.6,2.27,24,Yes
+789,32,Male,Lucknow,54000,Bronze,20/01/2022,4,2260.94,2.7,21.6,12.08,62,No
+790,41,Female,Pune,28000,Bronze,2021-10-20,2,636.98,4.1,3.7,4.36,10,No
+791,42,Male,delhi,"Rs. 66,000",Gold,30/08/2021,4,928.53,2.5,13.4,"0,53",4,Yes
+792,20,Female,Delhi,45000,Bronze,15-Oct-2021,3,1492.50,3.6,4.8,2.96,62,Yes
+793,41,Female,LUCKNOW,36000,Bronze,06-Dec-2021,3,875.75,3.1,6.9,21.52,68,No
+794,44,Male,delhi,81000,Platinum,2020-05-01,11,1056.89,4.2,11.4,5.05,6,Yes
+795,41,Female,Mumbai,53000,Silver,2024-10-14,3,1304.33,4.6,0.0,11.89,12,No
+796,42,Male,Delhi,46000,Silver,2023-10-01,5,840.77,4.1,5.6,10.53,97,No
+797,18,male,DELHI,26000,Silver,2023-01-21,5,677.06,4.8,7.1,6.96,41,N
+798,35,Female,Mumbai,44000,Bronze,2022-12-15,4,1131.04,3.0,8.2,9.98,11,Y
+19,31,Male,lucknow,36000,Bronze,,3,1032.73,4.6,3.2,13.36,61,Yes
+799,28,Female,Delhi,35000,SILVER,19/02/2020,3,979.87,3.7,2.9,9.96,38,No
+800,44,Female,Bengaluru,72000,Gold,13-Mar-2020,2,1879.47,4.4,11.0,2.05,,Yes
+801,45,?,Mumbai,91000,Silver,2021-10-08,4,1950.46,3.5,0.0,6.71,1,Yes
+802,18,Male,Lucknow,39000,SILVER,2020-06-25,7,1017.19,4.9,15.6,7.47,26,Yes
+803,18,,Lucknow,Rs 30000,Bronze,2024-02-05,2,575.61,4.3,0.0,3.13,73,No
+804,,Male,Delhi,18000,Silver,23/11/2022,5,1098.33,3.9,11.8,6.03,8,Yes
+805,22,F,Delhi,"Rs. 28,000",Bronze,28-Feb-2022,2,1762.77,3.4,6.6,3.13,24,No
+806,39,Male,Mumbai,"67,000",Gold,2021-01-23,8,1145.28,2.7,8.0,3.87,1,Yes
+807,39,Female,Pune,59000,Silver,2024-07-25,3,3012.51,4.2,0.0,11.38,1,Yes
+808,32,FEMALE,mumbai,43000,Bronze,21-Jun-2024,4,728.54,1.8,3.5,9.74,5,No
+809,30,Male,Mumbai,"Rs. 37,000",silver,2023-05-07,6,711.67,3.5,11.6,1.31,5,yes
+412,38,male,Bengaluru,34000,Bronze,,2,2408.20,3.6,0.0,4.28,4,No
+810,32,FEMALE,Delhi,35000,Bronze,09-Dec-2023,8,239.06,3.9,0.0,1.53,2,No
+811,52,MALE,Mumbai,68000,Gold,07-Jun-2024,9,1270.39,3.2,0.0,0.85,64,Yes
+812,44,female,Delhi,64000,Bronze,2021-08-21,4,2638.76,3.3,1.5,19.07,27,No
+813,26,Male,Delhi,62000,Silver,2021-03-22,2,2653.74,3.3,11.3,"6,31",54,Yes
+814,56,FEMALE,BENGALURU,83000,Platinum,04-Apr-2020,7,2465.60,3.5,4.7,5.07,16,Yes
+815,37,Male,Mumbai,47000,Bronze,2023-05-14,12,1198.20,4.2,6.9,11.18,32,Yes
+816,42,Male,Bengaluru,57000,BRONZE,2024-11-22,1,2952.09,2.1,0.0,1.42,9,No
+817,52, Female,Mumbai,66000,Bronze,27-Jul-2019,4,932.71,2.4,22.7,7.23,50,Yes
+818,40,Female,Bengaluru,57000,Silver,14-Dec-2020,6,567.74,4.4,0.0,5.66,11,Yes
+819,44,Male,Lucknow,49000,Silver,04/07/2023,7,986.48,4.1,1.0,5.89,3,Yes
+820,58,Female,,64000,Silver,2019-10-14,2,709.57,4.2,0.0,7.43,73,No
+821,53,Female,Mumbai,76000,Gold,2021-01-31,7,,3.8,0.0,5.72,22,yes
+822,41, Male,Mumbai,45000,Bronze,20-Nov-2023,2,1105.20,4.8,2.1,3.89,40,No
+823,50,Male,Mumbai,78000,SILVER,2024-06-08,6,1142.60,3.6,0.0,9.53,20,Yes
+824,31,Male,Delhi,50000,Gold,02/08/2022,5,1640.63,2.9,0.0,3.40,1,Yes
+825,34,Female,Mumbai,60000,Bronze,08/04/2020,3,2196.49,3.7,0.0,2.21,129,No
+826,40,,Bengaluru,87000,Platinum,2025-06-21,8,2604.26,2.7,0.0,16.89,4,Yes
+827,32,?,Bengaluru,55000,Gold,20/06/2022,10,,3.6,0.0,11.13,8,Yes
+828,29,Male, Pune ,59000,Silver,20/05/2025,6,929.97,2.6,6.9,8.95,9,Yes
+829,37,Male,Delhi,50000,Silver,22-Dec-2019,4,721.71,0.0,0.0,4.61,30,yes
+830,19,Female,pune,18000,Bronze,2021-03-19,6,234.47,2.2,0.0,7.18,17,No
+831,42,male,Pune,70000,Gold,15/02/2019,12,1401.01,0.0,0.0,17.45,11,Yes
+832,43,Male,PUNE,70000,Platinum,2021-10-31,9,637.50,3.0,2.5,4.62,8,Yes
+833,61,Female,,98000,Platinum,2019-03-13,11,1835.82,3.7,0.0,4.96,1,Yes
+834,39,Female,Pune,37000,Bronze,19/08/2020,1,1032.84,3.2,27.5,6.87,19,No
+835,32,Male,Bengaluru,71000,Gold,2025-02-06,5,973.20,2.8,0.0,13.90,51,Yes
+836,27,Male,MUMBAI,42000,Silver,2022-04-25,2,1062.38,3.2,0.0,1.73,43,No
+837,36,Male,Mumbai,60000,Gold,06-Jan-2021,1,2376.92,4.0,40.0,3.42,28,Yes
+204,57,Male,Delhi,70000,Silver,2019-04-14,2,1779.88,3.8,1.9,4.43,7,Yes
+838,19,M,Bengaluru,55000,Bronze,23/12/2023,4,1833.79,2.9,19.7,10.07,1,Yes
+839,36,Male,Mumbai,71000,Bronze,01/02/2021,3,637.87,2.9,7.9,9.34,19,No
+840,29,Male,Bengaluru,39000,Silver,12/02/2021,7,1693.86,3.8,0.0,2.69,70,Yes
+841,,Male,Lucknow,35000,Bronze,2023-03-30,0,1135.30,2.5,0.0,4.51,90,No
+842,37,Male,Pune,36000,Bronze,05/08/2024,1,1503.94,4.1,18.5,19.68,35,No
+843,33,Male,Delhi,25000,Bronze,23/09/2023,5,,3.7,10.5,0.92,3,
+844,33,Male,Bengaluru,31000,Silver,2022-12-31,3,1151.72,2.0,5.8,12.95,104,No
+845,24,Male,Lucknow,26000,Bronze,2024-10-11,1,1565.37,2.9,0.0,8.44,83,No
+846,18,Male,Bengaluru,29000,Bronze,2023-04-03,2,267.51,2.9,0.0,4.45,32,No
+847,999,Male,Lucknow,27000,BRONZE,2025-06-29,3,809.86,4.6,0.0,9.63,66,No
+848,45,Female,Delhi,55000,Gold,2020-05-30,5,618.19,4.2,11.9,8.29,2,Yes
+849,53,Female,Delhi,73000,Platinum,2019-12-06,8,1587.96,3.3,11.7,2.60,24,Yes 
+850,18,Female,Lucknow,24000,Bronze,2022-10-06,2,873.73,5.0,8.5,12.86,10,No
+851,32,Male,Bengaluru,56000,Gold,,7,778.12,2.7,15.6,4.97,45,No
+852,25,Male,Bengaluru,43000,Silver,2019-02-02,7,1876.13,2.9,6.4,,27,Yes
+853,28,Female,Delhi,41000,Silver,25/09/2023,5,733.92,4.3,12.6,14.79,27,No
+854,34,,DELHI,52000,Gold,2025-05-15,6,965.83,4.3,3.9,7.80,12,Yes
+855,40,Female,Bengaluru,61000,Gold,2023-07-10,2,1384.84,5.0,13.2,,14,Yes
+856,32,Female,pune,18000,Silver,2024-03-28,2,1115.19,2.3,28.7,4.12,145,no
+857,52,Male,Bengaluru,38000,Bronze,17/11/2020,2,757.41,4.8,13.0,2.16,139,No
+858,58,male,Mumbai,86000,Platinum,2019-08-23,4,736.34,4.3,0.0,1.36,,Yes
+859,45,Male,lucknow,69000,Bronze,2025-02-04,5,1413.57,3.2,18.1,6.46,1,
+860,44,Male,Delhi,59000,Silver ,2020-12-10,1,884.81,0.0,20.1,2.72,33,Yes 
+861,59,Female,Mumbai,,Gold,2021-02-11,7,2822.13,3.6,6.8,1.06,14,yes
+862,40,Male,Pune,49000,Silver,17/02/2023,5,1430.10,4.1,0.0,6.48,39,Yes
+863,42,Male,Delhi,61000,Silver,20-Apr-2023,8,1823.63,3.8,0.0,2.09,7,Yes
+864,27,Female,pune,22000,Bronze,26/10/2023,3,949.44,4.0,24.1,2.16,11,No
+865,23,Female,Pune,18000,Bronze,2020-11-03,3,637.37,3.8,0.0,2.54,29,No
+866,24,Male,Bengaluru,48000,Silver,2021-05-05,4,2653.93,5.0,0.0,10.31,37,Yes
+867,53,Male,Pune,51000,Platinum,2023-11-12,9,796.57,3.3,11.2,3.76,18,Yes
+517,39,FEMALE,Delhi,70000,Gold,13/07/2022,7,520.97,3.0,5.3,13.27,1,Yes
+868,25,Male,Delhi,44000,Silver,08/07/2022,4,1855.87,4.1,0.0,3.08,71,No
+474,26,Female, Mumbai ,27000,Bronze,2019-11-18,1,689.53,3.4,8.8,8.23,74,No
+869,48,Female,Mumbai,65000,Silver,2025-04-27,4,1366.97,0.0,0.0,14.67,2,No
+870,41,Female, Mumbai ,61000,Gold,2025-03-28,2,504.17,0.0,0.0,3.96,20,Yes
+871,18,Female,Mumbai,,Silver,2020-10-05,2,696.02,3.4,0.0,"2,00",34,No
+872,42,female,Mumbai,"48,000",Silver,2022-02-20,4,1055.88,2.2,0.0,2.68,13,No
+873,43,Male,Mumbai,54000,Bronze,19/03/2021,1,1503.70,4.6,19.5,6.80,1,No
+874,37,Male,Mumbai,56000,Gold,2022-12-30,7,2947.36,3.9,20.0,"6,52",18,Yes
+875,26,Male,Pune,35000,Silver,04/03/2021,5,1036.44,0.0,0.0,6.01,7,Yes
+876,,female,MUMBAI,44000,Silver,06/08/2024,5,990.60,0.0,3.9,4.23,84,Yes
+877,31,Female,Pune,28000,Bronze,18-Jun-2019,3,336.50,3.8,0.0,19.30,28,No
+878,31,Male,Bengaluru,54000,Silver,2021-12-08,2,2989.60,3.6,4.0,20.79,13,No
+879,27,Male,pune,18000,Bronze,23/09/2023,3,1357.58,3.4,18.0,2.19,53,Yes
+880,40,Female, Delhi ,52000,Gold,,4,1659.43,3.1,21.2,12.15,21,No
+881,34,Female,Mumbai,37000,Bronze,10-Jun-2023,2,,1.7,0.0,6.13,29,No
+882,30,FEMALE,pune,21000,Bronze,14/02/2025,3,1294.00,4.3,7.5,7.74,53,Yes
+883,34,Female,Delhi,51000,Silver,,3,2561.29,3.5,2.8,2.78,40,No
+884,52,MALE,Mumbai,61000,Silver,2021-10-28,6,792.29,3.4,16.3,7.23,7,Yes
+885,59,Male,Delhi,75000,Silver,2022-01-10,5,3516.29,2.9,0.0,12.76,25,Yes
+886,29,Male,Lucknow,33000,Bronze,03/11/2020,2,1019.68,3.1,8.9,7.02,16,No
+887,30,,Delhi,61000,Gold,02/10/2024,5,1396.96,3.1,16.1,6.55,2,Yes
+888,45,Female,Mumbai,37000,Silver,24/05/2021,5,1149.27,2.2,0.0,2.03,23,No
+889,28,Female,Delhi,41000,Bronze,21/08/2019,4,1024.25,3.3,9.9,"10,61",89,No
+890,26,Male,Delhi,Rs 42000,Silver,2022-11-23,9,417.72,4.3,0.0,6.45,3,Yes
+891,40, Male,Bengaluru,61000,Gold,2020-12-26,7,2022.73,5.0,8.9,16.01,,Yes
+892,51,Male,,67000,Gold,2022-09-07,5,2784.04,2.5,14.7,3.05,25,NO
+893,18, Male,Lucknow,21000,Bronze,2024-12-03,3,1257.57,3.7,3.6,3.30,101,No
+894,49,,New Delhi,74000,Gold,2021-04-14,6,,3.9,14.7,6.77,2,Yes
+895,23,,Mumbai,35000,Bronze,07-Jan-2022,4,1229.18,3.4,0.0,5.54,5,No
+896,42,Male,Mumbai,75000,Platinum,16-Feb-2020,10,2574.71,4.5,11.6,,5,Yes
+897,18,?,pune,21000,Bronze,2022-05-05,3,1423.20,2.6,0.0,4.37,119,No
+898,35,Male,PUNE,,Silver,04/02/2023,7,803.78,4.6,10.3,14.63,15,Yes
+899,43,Female,Mumbai,66000,Silver,14/09/2024,4,693.92,4.5,0.0,1.52,22,Yes
+900,44,Male,Mumbai,63000,Silver,25/09/2021,5,3139.22,1.0,0.0,14.17,68,No
+901,38,Male,Pune,18000,Bronze,2024-07-31,2,282.42,3.1,0.0,1.16,7,No
+902,33,Female,Delhi,"36,000",Silver,08-Mar-2020,7,901.79,3.2,6.6,3.73,63,Yes
+903,39,Female,Mumbai,51000,Bronze,2022-05-18,4,1539.78,0.0,0.0,20.21,35,No
+904,48,Male,Bengaluru,49000,Silver,05/11/2021,6,1503.85,3.6,0.0,5.00,2,Yes 
+905,22,Female,,27000,bronze,22/10/2019,2,800.92,2.6,7.7,0.66,35,No
+906,50,Male,Delhi,81000,Gold,2024-02-27,4,2497.61,3.9,0.0,6.29,22,Yes
+907,49,Female,Delhi,62000,Gold,2019-03-14,8,1059.38,3.9,6.4,8.88,29,Yes
+698,43,Male,Bombay,44000,BRONZE,2020-11-01,3,2186.75,2.9,21.2,8.61,8,No
+908,40,Male,New Delhi,40000,Silver,01-Feb-2022,4,1512.16,2.9,22.3,1.87,27,No
+909,53,Female,Bengaluru,55000,Bronze,2025-02-25,4,,4.0,0.0,23.15,10,No
+910,33,Male,Mumbai,55000,Silver,13/12/2021,3,1439.67,3.3,14.3,1.74,1,No
+911,23, Female,Bengaluru,480000,Silver,01/03/2022,6,,3.6,20.3,8.06,24,Yes
+912,58,Female,Mumbai,80000,Gold,2023-12-16,5,1798.71,3.3,10.3,4.65,21,Yes
+913,53,Male,Mumbai,73000,Platinum,2023-11-25,6,3318.43,2.6,0.0,12.92,4,Yes
+914,51,Female,Mumbai,83000,Silver,05/04/2021,3,1367.70,3.2,23.4,3.96,145,Yes
+915,33,female,Pune,44000,Bronze,2023-02-23,2,1475.98,3.9,0.0,3.15,32,No
+916,50,Female,Delhi,78000,Platinum,23-Jul-2021,8,1455.94,4.7,0.0,"12,67",4,Yes
+917,52,Female,Delhi,62000,platinum,27-Jul-2020,7,1395.48,4.1,12.6,2.76,2,Yes
+918,42,Female,BENGALURU,71000,Gold,23/07/2021,6,518.43,4.1,9.1,7.84,70,Yes
+919,27,Female,Delhi,62000,Bronze,13-Jun-2019,3,2632.21,3.0,9.8,4.52,6,Yes
+920,40,Female,Bengaluru,73000,Silver,10/09/2024,2,549.57,2.1,1.6,24.18,59,No
+921,41,Female,Mumbai,61000,Silver,2023-11-17,6,663.49,4.5,0.0,0.80,32,Y
+922,42,Male, Lucknow ,59000,silver,2019-10-08,4,775.21,3.6,0.0,"7,53",57,YES
+923,42,Male,Lucknow,69000,Gold,04/06/2020,5,2531.22,4.6,1.5,5.42,116,Yes
+924,41, Female,Delhi,67000,Platinum,2019-03-20,5,1311.02,3.5,13.8,19.81,16,Yes
+925,48,F,Mumbai,,Silver,2021-03-11,5,1625.28,4.5,26.3,17.11,45,Yes
+926,,Female,Bengaluru,42000,Bronze,05-Apr-2020,2,2086.46,2.4,9.3,6.06,14,No
+927,45,Female,Pune,"53,000",Gold,2022-09-25,2,1437.59,3.2,40.0,5.46,46,Yes
+928,32,Male,Bengaluru,38000,Bronze,25-Jan-2025,6,1422.48,2.3,0.0,8.91,1,no
+929,42,Male,,38000,Gold,01-May-2019,6,942.67,4.7,10.5,"6,77",17,Yes
+930,28,M,Pune,28000,Bronze,2024-11-14,0,936.34,3.6,8.7,5.36,25,No
+931,33,Male,,"32,000",Bronze,2021-07-12,5,1351.60,3.2,13.1,1.19,,Yes
+932,39,female,Bengaluru,37000,Bronze,2023-06-15,3,1281.77,4.5,7.4,5.41,76,No 
+933,32,Male,Bengaluru,66000,Bronze,20/02/2020,6,889.24,3.9,16.7,9.56,1,Yes
+934,33,Female,Mumbai,46000,Silver,09/05/2025,5,821.00,1.9,7.9,2.40,16,Yes
+935,18,Male,Bengaluru,36000,Bronze,02/03/2025,4,1039.11,2.8,5.5,7.47,12,No
+936,52,Male,LUCKNOW,54000,Gold,2021-11-01,12,1221.42,3.3,0.0,16.22,2,Yes
+937,32, Female,Delhi,32000,Bronze,2024-09-07,3,1086.82,4.0,0.0,11.22,1,No
+938,33,Female,Lucknow,26000,Silver,05/04/2021,1,342.68,3.7,0.0,"5,79",102,No
+939,44,Male,mumbai,58000,Silver,02-Oct-2022,3,1695.04,4.6,0.0,6.24,116,No
+940,44,Male,Bengaluru,53000,gold,2022-10-21,7,839.50,3.6,1.6,6.94,4,No
+941,47,Female,Pune,45000,Bronze,2020-09-07,1,1278.34,4.8,18.0,5.40,20,Yes
+942,23,Female,Lucknow,32000,Silver,2022-11-20,5,847.22,2.2,0.0,2.47,8,NO
+943,,Male,Pune,57000,Silver,2023-01-04,5,1201.28,3.7,7.6,12.62,9,Yes
+944,32,M,Mumbai,49000,Bronze,09/03/2023,3,1174.99,2.2,19.1,9.63,12,No
+945,35,Female,Delhi,53000,Silver,07-May-2024,5,1641.96,3.7,15.5,9.50,18,No
+946,47,Male,Bengaluru,72000,Bronze,2023-10-13,3,824.88,1.8,7.7,2.36,9,Yes
+947,44,Male,Pune,91000,Platinum,2025-01-29,4,2169.40,3.9,10.8,1.05,19,Yes
+948,39,Male,Lucknow,32000,Silver,2023-02-21,5,784.35,3.5,20.6,1.33,79,YES
+949,32,Female,Bangalore,69000,Gold,25/01/2023,9,1718.43,3.9,0.0,6.64,23,Yes
+950,52,Male,Bengaluru,65000,Platinum ,31-Oct-2021,11,1044.32,3.9,18.2,1.00,16,Yes
+951,40,Male,Bengaluru,67000,Silver,2022-04-27,5,2610.37,3.3,5.5,8.01,111,No
+952,55,Male,Mumbai,79000,Silver,2020-07-03,1,325.44,3.5,0.0,6.48,21,yes
+953,37,male,Bangalore,Rs 47000,Gold,17/07/2021,5,1472.58,2.4,27.9,11.36,19,No
+954,34,Male,Bengaluru,42000,Bronze,2024-05-01,2,1001.39,3.5,20.1,,46,No
+955,35,Female,Delhi,91000,Gold,2022-12-19,5,914.78,2.9,0.0,3.33,8,Yes
+956,42,Male,Bengaluru,59000,Silver,2022-03-27,5,3027.45,3.5,1.9,2.56,18,Yes
+957,23,Male,Bengaluru,35000,Gold,2023-08-16,6,272.70,3.9,0.0,11.29,58,No
+958,52,FEMALE,Mumbai,43000,Gold,2024-08-08,9,738.43,4.8,0.0,8.97,69,Yes
+959,42,female,,49000,Silver,2023-03-20,3,2272.99,3.1,10.2,6.42,30,Yes
+960,37,Female,Mumbai,38000,Silver,2022-03-20,4,631.74,4.1,7.4,,81,No
+961,43,Male,BENGALURU,76000,Platinum,2019-05-13,8,4652.59,4.4,2.4,7.43,16,Yes
+962,39, Male,Mumbai,46000,Silver,2021-01-17,7,2881.06,4.1,0.0,5.23,13,Yes
+963,45,Female,Mumbai,60000,Silver,2023-02-23,1,2284.27,3.6,21.0,"11,70",11,Yes
+964,57,Male,Mumbai,78000,Platinum,16-Mar-2025,14,1055.63,3.8,10.6,3.65,1,Yes
+965,20,Male,Bengaluru,18000,Bronze,2020-12-05,6,607.71,4.2,0.0,6.79,81,No
+966,35,male,Delhi,59000,Gold,2023-11-13,8,1847.93,4.0,4.8,10.69,7,Yes
+967,34,Male,Mumbai,38000,silver,29-Apr-2021,2,2588.62,3.9,1.6,,25,No
+968,37,Male,lucknow,18000,Bronze,18/02/2022,3,967.99,2.9,0.0,7.86,25,No
+969,41,M,Pune,34000,Bronze,23/03/2024,6,1397.12,5.0,7.2,3.96,13,Yes
+970,52,Male,Pune,91000,Gold,2020-04-28,9,2134.37,4.8,18.6,17.87,,Yes
+971,20,Male,bengaluru,,Silver,14/06/2024,6,1255.89,4.0,4.0,8.49,3,Yes
+972,34,Male,Delhi,39000,Silver,2020-05-12,8,814.71,4.0,0.0,6.06,15,Yes
+973,47,Male,Delhi,52000,Silver,21/08/2021,3,1620.16,3.9,0.0,10.13,4,Yes
+974,21,MALE,Lucknow,23000,Bronze,23/11/2021,3,1456.64,4.0,0.0,,11,No
+975,,Female,Delhi,"86,000",Platinum,20/03/2023,6,1288.61,3.3,32.5,3.76,7,Yes
+976,40,Male,Pune,37000,Bronze,2019-02-04,1,1287.64,2.9,8.2,,28,No
+977,21,Male,Mumbai,18000,Bronze,2023-02-25,2,1534.18,3.3,0.0,16.35,7,No
+978,55,Male,Mumbai,Rs 94000,Platinum,21/10/2024,10,1365.69,3.1,1.8,5.08,7,Yes
+979,22,Male, Mumbai ,46000,Silver,2024-10-07,3,801.53,5.0,2.9,13.41,116,Yes
+980,28,Male,Mumbai,30000,Bronze,2023-07-28,0,1271.94,4.1,6.0,3.48,21,No
+981,-2,Female,Delhi,58000,Bronze,2024-03-30,5,712.31,3.6,9.4,1.09,48,Yes
+982,38,Male,Delhi,,Bronze,2025-04-17,2,917.13,3.9,10.3,3.89,43,No
+983,31,Female,Mumbai,"Rs. 68,000",Silver,2020-03-03,6,1367.42,3.3,0.0,9.98,40,Yes 
+984,53,,Delhi,59000,Silver,2024-10-27,,2547.19,4.0,9.7,5.74,28,No
+985,26,Male,Pune,18000,Bronze,2022-08-18,3,652.36,4.6,16.7,8.87,48,NO
+986,47,,Bengaluru,72000,Silver,2019-02-02,4,1951.48,4.4,0.0,"4,05",23,Yes
+987,33,Male,Mumbai,42000,Silver,04/06/2022,2,1151.82,4.2,0.0,2.80,40,no
+988,44,Female,Pune,64000,Gold,2023-06-04,3,852.51,3.8,9.7,"6,41",21,Yes
+989,,Male,Bengaluru,38000,Bronze,03/04/2019,0,458.90,4.8,2.0,9.86,73,No
+990,20,Female,Delhi,44000,Silver,2020-04-19,4,978.58,3.0,11.3,4.45,49,No
+991,45,Male,Pune,67000,Gold,2023-10-11,4,2457.94,3.2,0.0,7.95,29,No
+992,29,Female,Lucknow,39000,Silver ,25/05/2021,4,743.80,3.9,4.0,1.82,32,No
+993,40,Male,Pune,79000,Platinum,2023-06-03,6,1287.07,0.0,10.1,11.09,14,Yes
+994,19,Male,Mumbai,36000,Bronze,2020-03-06,4,889.86,3.0,1.8,4.29,43,No
+995,37,Male,Delhi,50000,Bronze,2024-02-10,3,1588.94,2.0,6.9,4.02,36,No
+996,49,Female,Bengaluru,34000,Bronze,2021-02-17,4,899.57,3.1,0.0,10.51,69,N
+997,37,Female,Mumbai,54000,Silver,2023-07-06,4,2434.18,4.0,24.2,15.42,13,Yes
+998,49,Male,Pune,43000,Silver,19/10/2019,4,2822.66,5.0,0.0,3.72,12,No
+999,31,Male,Mumbai,42000,Silver,25/04/2024,4,2239.79,4.5,0.0,5.76,18,Yes
+1000,39,Male,Lucknow,48000,Bronze,16-Dec-2022,3,871.38,4.2,9.4,6.54,9,Yes
