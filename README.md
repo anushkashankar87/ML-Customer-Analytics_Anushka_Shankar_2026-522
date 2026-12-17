@@ -3,11 +3,17 @@
 **Anushka Shankar** · Roll No. 2026/522
 
 ## Contents
-| File | Description | Status |
-|---|---|---|
-| `Data_Pre_Processing_Part_1_Anushka_Shankar_2026_522.ipynb` | Data cleaning (inconsistent text, numbers stored as text, decimal commas, hidden zeros, mixed date formats, duplicates, outliers), exploratory queries (groupby, crosstab, pivot tables), missing values, encoding, train/test split, feature scaling | ✅ Complete |
-| `Data_Post_Processing_Part_2_Anushka_Shankar_2026_522.ipynb` | Train a logistic regression, then post-process its output: decode labels, undo scaling, evaluate (accuracy, precision, recall), tune the decision threshold with cross-validation, probability bands, business rules, export a report | ✅ Complete |
-| `customers.csv` | Messy made-up customer dataset (1,000 customers, 14 columns incl. decimal values) used in both notebooks | — |
+All notebooks use the same dataset and run on their own (locally or via the **Open in Colab** badge at the top of each).
+
+| # | Notebook | Topics | Status |
+|---|---|---|---|
+| 1 | `Data_Pre_Processing_Part_1_Anushka_Shankar_2026_522.ipynb` | Exploring the data; cleaning inconsistent text, numbers stored as text, decimal commas, hidden zeros, mixed date formats, duplicates and outliers; missing values; encoding; train/test split; feature scaling | ✅ Complete |
+| 2 | `Data_Pre_Processing_Part_2_Anushka_Shankar_2026_522.ipynb` | Going deeper: comparing imputation strategies (group-wise, KNN, missing indicators), outlier methods (IQR, z-score, capping), skewness and log transforms, encoding alternatives, binning, Standard/MinMax/Robust scaling, feature engineering | ✅ Complete |
+| 3 | `Supervised_Learning_Part_3_Pipelines_Anushka_Shankar_2026_522.ipynb` | `Pipeline` and `ColumnTransformer`, linear regression on annual spend, leak-free cross-validation, `GridSearchCV`, predicting for new raw customers | ✅ Complete |
+| 4 | `Supervised_Learning_Part_4_Data_Visualisation_Anushka_Shankar_2026_522.ipynb` | Skewness, outliers and boxplots, spread, relationships and correlation heatmap, business questions (groupby, crosstab, pivot tables) with charts, EDA workflow | ✅ Complete |
+| 5 | `Supervised_Learning_Part_5_Linear_Regression_Anushka_Shankar_2026_522.ipynb` | Linear regression in depth: equation by hand, OLS summary, t/F tests, confidence vs prediction intervals, residual diagnostics, Breusch–Pagan, VIF, Durbin–Watson, influence, transformations, Ridge/Lasso | ✅ Complete |
+| 6 | `Supervised_Learning_Part_6_Regression_Algorithms_Anushka_Shankar_2026_522.ipynb` | Business case: simple vs multiple linear vs logistic regression, each with a management interpretation; probabilities, confusion matrix, precision/recall and choosing a decision threshold | ✅ Complete |
+| — | `customers.csv` | Messy made-up retail customer dataset: 1,000 customers, 15 columns incl. decimal values; targets `Purchased` (Yes/No) and `Annual_Spend` (₹) | — |
 
 ## Tools
-Python · pandas · NumPy · scikit-learn
+Python · pandas · NumPy · scikit-learn · matplotlib · seaborn · statsmodels
