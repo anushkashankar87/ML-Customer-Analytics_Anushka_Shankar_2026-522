@@ -1,6 +1,6 @@
 # Supervised Learning – Practice Notebooks
 
-**Anushka Shankar** · LBSIM · Roll No. 2026/522
+**Anushka Shankar** · Roll No. 2026/522
 
 ## Contents
 | File | Description | Status |
